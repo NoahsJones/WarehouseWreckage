@@ -1,0 +1,1616 @@
+﻿Log file open, 07/22/22 10:32:36
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogProfilingDebugging: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogWindows: Started CrashReportClient (pid=11440)
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: WarehouseWreckage
+LogCore: UnrealTraceServer: Trace store launch successful
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.0-CL-19764885"
+LogCsvProfiler: Display: Metadata set : engineversion="5.0.1-19764885+++UE5+Release-5.0"
+LogCsvProfiler: Display: Metadata set : commandline="" "C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/WarehouseWreckage.uproject"""
+LogCsvProfiler: Display: Metadata set : os="Windows 10 (21H2) "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : loginid="2a4f132040dc391f90f01cac1b617ab0"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogPlatformFile: Not using cached read wrapper
+LogStats: Stats thread started at 0.306185
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -8:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-634163304A63BF191E88189AA6450400
+         Session CrashGUID >====================================================
+LogConfig: Display: Loading Mac ini files took 0.05 seconds
+LogConfig: Display: Loading HoloLens ini files took 0.05 seconds
+LogConfig: Display: Loading Android ini files took 0.05 seconds
+LogConfig: Display: Loading IOS ini files took 0.05 seconds
+LogConfig: Display: Loading TVOS ini files took 0.07 seconds
+LogConfig: Display: Loading Unix ini files took 0.07 seconds
+LogConfig: Display: Loading LinuxArm64 ini files took 0.08 seconds
+LogConfig: Display: Loading Linux ini files took 0.09 seconds
+LogConfig: Display: Loading VulkanPC ini files took 0.03 seconds
+LogConfig: Display: Loading Windows ini files took 0.04 seconds
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin FastBuildController
+LogPluginManager: Mounting Engine plugin MeshPainting
+LogPluginManager: Mounting Engine plugin XGEController
+LogPluginManager: Mounting Engine plugin Paper2D
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin BlendSpaceMotionAnalysis
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin CameraShakePreviewer
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin CLionSourceCodeAccess
+LogPluginManager: Mounting Engine plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting Engine plugin GitSourceControl
+LogPluginManager: Mounting Engine plugin NullSourceCodeAccess
+LogPluginManager: Mounting Engine plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PixWinPlugin
+LogPluginManager: Mounting Engine plugin PlasticSourceControl
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin PropertyAccessNode
+LogPluginManager: Mounting Engine plugin RiderSourceCodeAccess
+LogPluginManager: Mounting Engine plugin SubversionSourceControl
+LogPluginManager: Mounting Engine plugin TextureFormatOodle
+LogPluginManager: Mounting Engine plugin TraceDataFilters
+LogPluginManager: Mounting Engine plugin UObjectPlugin
+LogPluginManager: Mounting Engine plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting Engine plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin CryptoKeys
+LogPluginManager: Mounting Engine plugin CurveEditorTools
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin EditorDebugTools
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin FacialAnimation
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin MacGraphicsSwitching
+LogPluginManager: Mounting Engine plugin MaterialAnalyzer
+LogPluginManager: Mounting Engine plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting Engine plugin ModelingToolsEditorMode
+LogPluginManager: Mounting Engine plugin PluginBrowser
+LogPluginManager: Mounting Engine plugin SequencerAnimTools
+LogPluginManager: Mounting Engine plugin SpeedTreeImporter
+LogPluginManager: Mounting Engine plugin StylusInput
+LogPluginManager: Mounting Engine plugin WorldPartitionHLODUtilities
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin BackChannel
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosClothEditor
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin GeometryFlow
+LogPluginManager: Mounting Engine plugin MeshLODToolset
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin OpenImageDenoise
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin SkeletalReduction
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin AlembicImporter
+LogPluginManager: Mounting Engine plugin AndroidMedia
+LogPluginManager: Mounting Engine plugin AvfMedia
+LogPluginManager: Mounting Engine plugin ImgMedia
+LogPluginManager: Mounting Engine plugin MediaCompositing
+LogPluginManager: Mounting Engine plugin MediaPlayerEditor
+LogPluginManager: Mounting Engine plugin WebMMedia
+LogPluginManager: Mounting Engine plugin WmfMedia
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin UdpMessaging
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin MatineeToLevelSequence
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin LauncherChunkInstaller
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AndroidFileServer
+LogPluginManager: Mounting Engine plugin AndroidMoviePlayer
+LogPluginManager: Mounting Engine plugin AndroidPermission
+LogPluginManager: Mounting Engine plugin AppleImageUtils
+LogPluginManager: Mounting Engine plugin AppleMoviePlayer
+LogPluginManager: Mounting Engine plugin ArchVisCharacter
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin ChunkDownloader
+LogPluginManager: Mounting Engine plugin CustomMeshComponent
+LogPluginManager: Mounting Engine plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin GeometryCache
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GoogleCloudMessaging
+LogPluginManager: Mounting Engine plugin GooglePAD
+LogPluginManager: Mounting Engine plugin HairStrands
+LogPluginManager: Mounting Engine plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LocationServicesBPLibrary
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin MobilePatchingUtils
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin ResonanceAudio
+LogPluginManager: Mounting Engine plugin RuntimePhysXCooking
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin Synthesis
+LogPluginManager: Mounting Engine plugin WebMMoviePlayer
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin WindowsMoviePlayer
+LogPluginManager: Mounting Engine plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting Engine plugin InterchangeEditor
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Mounting Engine plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OnlineSubsystemIOS
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Bridge/Content/' mounted to '/Bridge/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/2D/Paper2D/Content/' mounted to '/Paper2D/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRig/Content/' mounted to '/ControlRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/ControlRigSpline/Content/' mounted to '/ControlRigSpline/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Animation/IKRig/Content/' mounted to '/IKRig/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Developer/AnimationSharing/Content/' mounted to '/AnimationSharing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/GeometryMode/Content/' mounted to '/GeometryMode/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/ModelingToolsEditorMode/Content/' mounted to '/ModelingToolsEditorMode/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Editor/SpeedTreeImporter/Content/' mounted to '/SpeedTreeImporter/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Enterprise/DatasmithContent/Content/' mounted to '/DatasmithContent/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosClothEditor/Content/' mounted to '/ChaosClothEditor/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosNiagara/Content/' mounted to '/ChaosNiagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/ChaosSolverPlugin/Content/' mounted to '/ChaosSolverPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/FullBodyIK/Content/' mounted to '/FullBodyIK/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/GeometryCollectionPlugin/Content/' mounted to '/GeometryCollectionPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/GeometryFlow/Content/' mounted to '/GeometryFlow/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/MeshLODToolset/Content/' mounted to '/MeshLODToolset/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/MeshModelingToolsetExp/Content/' mounted to '/MeshModelingToolsetExp/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Experimental/PythonScriptPlugin/Content/' mounted to '/PythonScriptPlugin/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/FX/Niagara/Content/' mounted to '/Niagara/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Media/MediaCompositing/Content/' mounted to '/MediaCompositing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/MovieScene/SequencerScripting/Content/' mounted to '/SequencerScripting/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/AudioSynesthesia/Content/' mounted to '/AudioSynesthesia/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/GeometryProcessing/Content/' mounted to '/GeometryProcessing/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/HairStrands/Content/' mounted to '/HairStrands/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/MeshModelingToolset/Content/' mounted to '/MeshModelingToolset/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/ResonanceAudio/Content/' mounted to '/ResonanceAudio/'
+LogPackageName: Display: FPackageName: Mount point added: '../../Plugins/Runtime/Synthesis/Content/' mounted to '/Synthesis/'
+SourceControl: Source control is disabled
+SourceControl: Source control is disabled
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: Created online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE5+Release-5.0-CL-19764885
+LogInit: Engine Version: 5.0.1-19764885+++UE5+Release-5.0
+LogInit: Compatible Engine Version: 5.0.0-19505902+++UE5+Release-5.0
+LogInit: Net CL: 19505902
+LogInit: OS: Windows 10 (21H2) (), CPU: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz, GPU: NVIDIA GeForce GTX 1070 Ti
+LogInit: Compiled (64-bit): Apr 15 2022 04:06:52
+LogInit: Compiled with Visual C++: 19.29.30138.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.0
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_5.0/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 34
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 59
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 3
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 59
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 36
+LogDevObjectVersion:   UE5-PrivateFrosty (59DA5D52-1232-4948-B878-597870B8E98B): 8
+LogDevObjectVersion:   UE5-Dev-Cooker (26075A32-730F-4708-88E9-8C32F1599D05): 0
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   UE5-Dev-LWCRendering (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogInit: Object subsystem initialized
+LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+LogConfig: CVar [[r.DetectAndWarnOfBadDrivers:0]] deferred - dummy variable created
+LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+[2022.07.22-17.32.37:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2022.07.22-17.32.37:725][  0]LogConfig: CVar [[VisualizeCalibrationColorMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationColor.PPM_DefaultCalibrationColor]] deferred - dummy variable created
+[2022.07.22-17.32.37:725][  0]LogConfig: CVar [[VisualizeCalibrationGrayscaleMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale.PPM_DefaultCalibrationGrayscale]] deferred - dummy variable created
+[2022.07.22-17.32.37:725][  0]LogConfig: CVar [[MaxSkinBones:(Default=65536,PerPlatform=(("Mobile", 256)))]] deferred - dummy variable created
+[2022.07.22-17.32.37:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2022.07.22-17.32.37:725][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[s.MaxPackageSummarySize:16384]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__SoundBase]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__MaterialInterface]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__DeviceProfileManager]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2022.07.22-17.32.37:726][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Average",ToolTip="Simulates average internet conditions")]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Bad",ToolTip="Simulates laggy internet conditions")]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [Engine]
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[DefaultPVRTCQuality:1]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[DefaultASTCQualityBySpeed:1]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[DefaultASTCQualityBySize:3]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:WidgetBlueprint]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GroupActor]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MetaData]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ObjectRedirector]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NavMeshRenderingComponent]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ReflectionCaptureComponent]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:TextRenderComponent]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:Font]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:InterpCurveEdSetup]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MaterialExpression]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MatineeActorCameraAnim]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraEmitter]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraScript]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleEmitter]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleLODLevel]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleModule]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SubUVAnimation]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SoundNode]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GameplayEffectUIData]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:WidgetBlueprint]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:GroupActor]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MetaData]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:ObjectRedirector]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:InterpCurveEdSetup]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MatineeActorCameraAnim]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.AllowStaticLighting]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.GBuffer]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.VelocityOutputPass]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.SelectiveBasePassOutputs]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.DBuffer]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Symbols]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.GenerateSymbols]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.WriteSymbols]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.AllowUniqueSymbols]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.ExtraData]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Optimize]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.CompileShadersForDevelopment]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.MobileHDR]] deferred - dummy variable created
+[2022.07.22-17.32.37:726][  0]LogConfig: CVar [[VersionedIntRValues:r.UsePreExposure]] deferred - dummy variable created
+[2022.07.22-17.32.37:728][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2022.07.22-17.32.37:728][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2022.07.22-17.32.37:728][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2022.07.22-17.32.37:728][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2022.07.22-17.32.37:729][  0]LogConfig: CVar [[r.HairStrands.Interpolation.UseSingleGuide:0]] deferred - dummy variable created
+[2022.07.22-17.32.37:764][  0]LogD3D12RHI: Aftermath initialized
+[2022.07.22-17.32.37:764][  0]LogD3D12RHI: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+[2022.07.22-17.32.37:982][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce GTX 1070 Ti (Max supported Feature Level 12_1, shader model 6.6)
+[2022.07.22-17.32.37:982][  0]LogD3D12RHI: Adapter has 8079MB of dedicated video memory, 0MB of dedicated system memory, and 8159MB of shared system memory, 1 output[s]
+[2022.07.22-17.32.37:991][  0]LogD3D12RHI: Found D3D12 adapter 1: Microsoft Basic Render Driver (Max supported Feature Level 12_1, shader model 6.2)
+[2022.07.22-17.32.37:991][  0]LogD3D12RHI: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 8159MB of shared system memory, 0 output[s]
+[2022.07.22-17.32.37:993][  0]LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+[2022.07.22-17.32.37:993][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2022.07.22-17.32.37:993][  0]LogDeviceProfileManager: Applying CVar settings loaded from the selected device profile: [WindowsEditor]
+[2022.07.22-17.32.37:993][  0]LogHAL: Display: Platform has ~ 16 GB [17112330240 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2022.07.22-17.32.37:993][  0]LogDeviceProfileManager: Going up to parent DeviceProfile [Windows]
+[2022.07.22-17.32.37:993][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2022.07.22-17.32.37:993][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2022.07.22-17.32.37:993][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2022.07.22-17.32.37:993][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Config/WindowsEditor/Editor.ini]
+[2022.07.22-17.32.37:993][  0]LogInit: Computer: DESKTOP-3KESGN4
+[2022.07.22-17.32.37:993][  0]LogInit: User: noahs
+[2022.07.22-17.32.37:993][  0]LogInit: CPU Page size=4096, Cores=6
+[2022.07.22-17.32.37:993][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2022.07.22-17.32.37:993][  0]LogMemory: Memory total: Physical=15.9GB (16GB approx)
+[2022.07.22-17.32.37:993][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2022.07.22-17.32.37:993][  0]LogMemory: Process Physical Memory: 270.00 MB used, 280.23 MB peak
+[2022.07.22-17.32.37:993][  0]LogMemory: Process Virtual Memory: 227.67 MB used, 227.67 MB peak
+[2022.07.22-17.32.37:993][  0]LogMemory: Physical Memory: 6877.97 MB used,  9441.62 MB free, 16319.59 MB total
+[2022.07.22-17.32.37:993][  0]LogMemory: Virtual Memory: 9350.80 MB used,  21816.79 MB free, 31167.59 MB total
+[2022.07.22-17.32.37:993][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2022.07.22-17.32.38:004][  0]LogWindows: WindowsPlatformFeatures enabled
+[2022.07.22-17.32.38:017][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2022.07.22-17.32.38:018][  0]LogInit: Using OS detected language (en-US).
+[2022.07.22-17.32.38:018][  0]LogInit: Using OS detected locale (en-US).
+[2022.07.22-17.32.38:064][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2022.07.22-17.32.38:209][  0]LogInit: Setting process to per monitor DPI aware
+[2022.07.22-17.32.38:229][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2022.07.22-17.32.38:229][  0]LogWindowsTextInputMethodSystem:   - English (United States) - (Keyboard).
+[2022.07.22-17.32.38:229][  0]LogWindowsTextInputMethodSystem:   - English (United States) - Touch Input Correction (TSF IME).
+[2022.07.22-17.32.38:229][  0]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2022.07.22-17.32.38:250][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2022.07.22-17.32.38:250][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2022.07.22-17.32.38:412][  0]LogD3D12RHI: InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+[2022.07.22-17.32.38:419][  0]LogD3D12RHI: [Aftermath] Aftermath crash dumping enabled
+[2022.07.22-17.32.38:419][  0]LogD3D12RHI: Emitting draw events for PIX profiling.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: [Aftermath] Aftermath enabled and primed
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: [Aftermath] Aftermath resource tracking enabled
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device1 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device2 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device3 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device4 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device5 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device6 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: ID3D12Device7 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: D3D12 ray tracing tier 1.0 is supported.
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: AtomicInt64OnTypedResource is supported
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: AtomicInt64OnGroupShared is supported
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: AtomicInt64OnDescriptorHeapResource is supported
+[2022.07.22-17.32.38:507][  0]LogD3D12RHI: Shader Model 6.6 atomic64 is supported
+[2022.07.22-17.32.38:573][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for 3D Queue 0
+[2022.07.22-17.32.38:579][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for Copy Queue 0
+[2022.07.22-17.32.38:589][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for Compute Queue 0
+[2022.07.22-17.32.38:614][  0]LogD3D12RHI: Display: Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+[2022.07.22-17.32.38:614][  0]LogD3D12RHI: Display: Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+[2022.07.22-17.32.38:697][  0]LogD3D12RHI: Warning: Ray tracing is disabled for NVIDIA cards with the Pascal architecture.
+[2022.07.22-17.32.38:697][  0]LogD3D12RHI:     GPU DeviceId: 0x1b82 (for the marketing name, search the web for "GPU Device Id")
+[2022.07.22-17.32.38:697][  0]LogWindows: EnumDisplayDevices:
+[2022.07.22-17.32.38:697][  0]LogWindows:    0. 'NVIDIA GeForce GTX 1070 Ti' (P:1 D:1)
+[2022.07.22-17.32.38:698][  0]LogWindows:    1. 'NVIDIA GeForce GTX 1070 Ti' (P:0 D:0)
+[2022.07.22-17.32.38:698][  0]LogWindows:    2. 'NVIDIA GeForce GTX 1070 Ti' (P:0 D:0)
+[2022.07.22-17.32.38:698][  0]LogWindows:    3. 'NVIDIA GeForce GTX 1070 Ti' (P:0 D:0)
+[2022.07.22-17.32.38:698][  0]LogWindows: DebugString: FoundDriverCount:4 
+[2022.07.22-17.32.38:698][  0]LogD3D12RHI:     Adapter Name: NVIDIA GeForce GTX 1070 Ti
+[2022.07.22-17.32.38:698][  0]LogD3D12RHI:   Driver Version: 512.15 (internal:30.0.15.1215, unified:512.15)
+[2022.07.22-17.32.38:698][  0]LogD3D12RHI:      Driver Date: 3-17-2022
+[2022.07.22-17.32.38:698][  0]LogRHI: Texture pool is 4605 MB (70% of 6579 MB)
+[2022.07.22-17.32.38:698][  0]LogD3D12RHI: Async texture creation enabled
+[2022.07.22-17.32.38:698][  0]LogD3D12RHI: RHI has support for 64 bit atomics
+[2022.07.22-17.32.38:711][  0]LogRHI: GeForceNow SDK initialized: 0
+[2022.07.22-17.32.38:717][  0]LogTurnkeySupport: Running Turnkey SDK detection: ' -ScriptsForProject="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/WarehouseWreckage.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/TurnkeyReport_0.log" -log="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/TurnkeyLog_0.log" -project="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/WarehouseWreckage.uproject"  -platform=all'
+[2022.07.22-17.32.38:717][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.0/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/WarehouseWreckage.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/TurnkeyReport_0.log" -log="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/TurnkeyLog_0.log" -project="C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/WarehouseWreckage.uproject"  -platform=all" ]
+[2022.07.22-17.32.38:754][  0]LogTextureFormatETC2: Display: ETC2 Texture loading DLL: TextureConverter.dll
+[2022.07.22-17.32.38:766][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.5
+[2022.07.22-17.32.38:766][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2022.07.22-17.32.38:782][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2022.07.22-17.32.38:847][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLens'
+[2022.07.22-17.32.38:847][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'HoloLensClient'
+[2022.07.22-17.32.38:851][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2022.07.22-17.32.38:851][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2022.07.22-17.32.38:854][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2022.07.22-17.32.38:855][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+[2022.07.22-17.32.38:855][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2022.07.22-17.32.38:855][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2022.07.22-17.32.38:857][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64'
+[2022.07.22-17.32.38:857][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Server'
+[2022.07.22-17.32.38:858][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxArm64Client'
+[2022.07.22-17.32.38:861][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2022.07.22-17.32.38:861][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2022.07.22-17.32.38:868][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2022.07.22-17.32.38:868][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2022.07.22-17.32.38:868][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2022.07.22-17.32.38:868][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2022.07.22-17.32.38:868][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2022.07.22-17.32.38:880][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2022.07.22-17.32.38:883][  0]LogTargetPlatformManager: Unable to find audio format BINKA from hinted modules, loading all potential format modules to find it
+[2022.07.22-17.32.38:883][  0]LogTargetPlatformManager: Loaded format module AudioFormatADPCM
+[2022.07.22-17.32.38:883][  0]LogTargetPlatformManager:   ADPCM
+[2022.07.22-17.32.38:883][  0]LogTargetPlatformManager:   PCM
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager: Loaded format module AudioFormatBink
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager:   BINKA
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager: Loaded format module AudioFormatOgg
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager:   OGG
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager: Loaded format module AudioFormatOpus
+[2022.07.22-17.32.38:886][  0]LogTargetPlatformManager:   OPUS
+[2022.07.22-17.32.38:952][  0]LogTargetPlatformManager: Unable to find shader format SF_METAL from hinted modules, loading all potential format modules to find it
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager: Loaded format module MetalShaderFormat
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager:   SF_METAL
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager:   SF_METAL_MRT
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager:   SF_METAL_TVOS
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager:   SF_METAL_MRT_TVOS
+[2022.07.22-17.32.38:969][  0]LogTargetPlatformManager:   SF_METAL_SM5
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   SF_METAL_MACES3_1
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   SF_METAL_MRT_MAC
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager: Loaded format module ShaderFormatD3D
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   PCD3D_SM6
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   PCD3D_SM5
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   PCD3D_ES31
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   D3D_ES3_1_HOLOLENS
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager: Loaded format module ShaderFormatOpenGL
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   GLSL_150_ES31
+[2022.07.22-17.32.38:970][  0]LogTargetPlatformManager:   GLSL_ES3_1_ANDROID
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager: Loaded format module ShaderFormatVectorVM
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager:   VVM_1_0
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager: Loaded format module VulkanShaderFormat
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager:   SF_VULKAN_SM5
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager:   SF_VULKAN_ES31_ANDROID
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager:   SF_VULKAN_ES31
+[2022.07.22-17.32.38:976][  0]LogTargetPlatformManager:   SF_VULKAN_SM5_ANDROID
+[2022.07.22-17.32.38:976][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2022.07.22-17.32.38:976][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2022.07.22-17.32.38:983][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2022.07.22-17.32.38:984][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/ShaderAutogen/PCD3D_ES31/AutogenShaderHeaders.ush
+[2022.07.22-17.32.38:985][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2022.07.22-17.32.38:988][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2022.07.22-17.32.38:988][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchy Hierarchy.
+[2022.07.22-17.32.38:988][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.07.22-17.32.38:988][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchy Hierarchy.
+[2022.07.22-17.32.39:009][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1092 MiB)
+[2022.07.22-17.32.39:009][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.07.22-17.32.39:009][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchy Hierarchy.
+[2022.07.22-17.32.39:030][  0]LogDerivedDataCache: Speed tests for C:/Users/noahs/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.02 seconds
+[2022.07.22-17.32.39:030][  0]LogDerivedDataCache: Display: Performance to C:/Users/noahs/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.29ms. RandomReadSpeed=340.26MBs, RandomWriteSpeed=65.34MBs. Assigned SpeedClass 'Local'
+[2022.07.22-17.32.39:030][  0]LogDerivedDataCache: Using Local data cache path C:/Users/noahs/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2022.07.22-17.32.39:031][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2022.07.22-17.32.39:031][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchy Hierarchy.
+[2022.07.22-17.32.39:048][  0]LogVirtualization: VirtualizationSystem name found in ini file: None
+[2022.07.22-17.32.39:048][  0]LogVirtualization: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2022.07.22-17.32.39:048][  0]LogShaderCompilers: Guid format shader working directory is -28 characters bigger than the processId version (../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Intermediate/Shaders/WorkingDirectory/21344/).
+[2022.07.22-17.32.39:049][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/noahs/AppData/Local/Temp/UnrealShaderWorkingDir/301814F04284321407304A9224F5CD56/'.
+[2022.07.22-17.32.39:049][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2022.07.22-17.32.39:049][  0]LogShaderCompilers: Display: Using Local Shader Compiler with 9 workers.
+[2022.07.22-17.32.40:563][  0]LogSlate: Using FreeType 2.10.0
+[2022.07.22-17.32.40:579][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2022.07.22-17.32.40:920][  0]LogAssetRegistry: FAssetRegistry took 0.1339 seconds to start up
+[2022.07.22-17.32.41:235][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2022.07.22-17.32.41:432][  0]LogSerialization: UsePackageTrailer: 'false'
+[2022.07.22-17.32.41:432][  0]LogTexture: Display: Texture Encode Speed: FinalIfAvailable (editor).
+[2022.07.22-17.32.43:512][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2022.07.22-17.32.43:512][  0]LogDeviceProfileManager: Active device profile: [00000686CAB447C0][00000686BFF00000 50] WindowsEditor
+[2022.07.22-17.32.43:512][  0]LogDeviceProfileManager: Profiles: [00000686CAB44980][00000686BFE6A000 50] Windows, [00000686CAB447C0][00000686BFF00000 50] WindowsEditor, [00000686CAB44280][00000686BFEB5000 50] WindowsServer, [00000686CAB42140][00000686AAA7C800 50] WindowsClient, [00000686CAB41F80][00000686CACF0000 50] IOS, [00000686CAB439C0][00000686CACF5000 50] iPadAir2, [00000686CAB45080][00000686CACFA000 50] IPadPro, [00000686CAB45400][00000686CACF7800 50] iPadAir3, [00000686CAB40700][00000686CACFC800 50] iPadAir4, [00000686CAB42F40][00000686BFEB2800 50] iPadMini4, [00000686CAB42BC0][00000686CAD50000 50] iPadMini5, [00000686CAB432C0][00000686CAD55000 50] iPadMini6, [00000686CAB47FC0][00000686CAD5C800 50] iPhone6S, [00000686CAB48340][00000686CAD5A000 50] iPhone7, [00000686CAB486C0][00000686CAD57800 50] iPodTouch7, [00000686CAB42A00][00000686CACF2800 50] iPhone6SPlus, [00000686CAB47E00][00000686CAD60000 50] iPhone7Plus, [00000686CAB42680][00000686CAD65000 50] iPhoneSE, [00000686CAB42840][00000686CAD67800 50] iPhone8, [00000686CAB478C0][00000686CAD6A000 50] iPhone8Plus, [00000686CAB44D00][00000686CAD6C800 50] iPhoneX, [00000686CAB41180][00000686CAD52800 50] iPhoneXS, [00000686CAB47700][00000686CAD70000 50] iPhoneXSMax, [00000686CAB42D80][00000686CAD75000 50] iPhoneXR, [00000686CAB47540][00000686CAD77800 50] iPhone11, [00000686CAB48C00][00000686CAD7A000 50] iPhone11Pro, [00000686CAB47380][00000686CAD7C800 50] iPhone11ProMax, [00000686CAB424C0][00000686CAD62800 50] iPhoneSE2, [00000686CAB47C40][00000686CAD80000 50] iPhone12Mini, [00000686CAB40E00][00000686CAD85000 50] iPhone12, [00000686CAB40C40][00000686CAD87800 50] iPhone12Pro, [00000686CAB416C0][00000686CAD8A000 50] iPhone12ProMax, [00000686CAB44440][00000686CAD8C800 50] iPhone13Mini, [00000686CAB41880][00000686CAD72800 50] iPhone13, [00000686CAB44600][00000686CAD90000 50] iPhone13Pro, [00000686CAB45B00][00000686CAD95000 50] iPhone13ProMax, [00000686CAB471C0][00000686CAD97800 50] iPadPro105, [00000686CAB41340][00000686CAD9A000 50] iPadPro129, [00000686CAB463C0][00000686CAD9C800 50] iPadPro97, [00000686CAB42300][00000686CAD82800 50] iPadPro2_129, [00000686CAB41500][00000686CADA0000 50] iPad5, [00000686CAB48180][00000686CADA5000 50] iPad6, [00000686CAB40540][00000686CADA7800 50] iPad7, [00000686CAB47000][00000686CADAA000 50] iPad8, [00000686CAB440C0][00000686CADAC800 50] iPad9, [00000686CAB46040][00000686CAD92800 50] iPadPro11, [00000686CAB46AC0][00000686CADB0000 50] iPadPro2_11, [00000686CAB45CC0][00000686CADB5000 50] iPadPro3_11, [00000686CAB48A40][00000686CADB7800 50] iPadPro3_129, [00000686CAB43640][00000686CADBA000 50] iPadPro4_129, [00000686CAB44EC0][00000686CADBC800 50] iPadPro5_129, [00000686CAB40FC0][00000686CADA2800 50] AppleTV, [00000686CAB40380][00000686CADC0000 50] AppleTV4K, [00000686CAB48880][00000686CADC5000 50] TVOS, [00000686CAB4A480][00000686CADCA000 50] Mac, [00000686CAB4A800][00000686CADC7800 50] MacEditor, [00000686CAB45E80][00000686CADCC800 50] MacClient, [00000686CAB46740][00000686CADB2800 50] MacServer, [00000686CAB4A640][00000686CACD2800 50] Linux, [00000686CAB4AF00][00000686CACD0000 50] LinuxEditor, [00000686CAB46200][00000686CACD7800 50] LinuxArm64Editor, [00000686CAB4A2C0][00000686CACDA000 50] LinuxArm64, [00000686CAB401C0][00000686CACDC800 50] LinuxClient, [00000686CAB4B0C0][00000686CADC2800 50] LinuxArm64Client, [00000686CAB47A80][00000686CADF0000 50] LinuxServer, [00000686CAB43D40][00000686CADF5000 50] LinuxArm64Server, [00000686CAB49F40][00000686CADF7800 50] Android, [00000686CAB49D80][00000686CADFA000 50] Android_Preview_OpenGL, [00000686CAB41A40][00000686CADFC800 50] Android_Preview_Vulkan, [00000686CAB49300][00000686CACD5000 50] Android_Low, [00000686CAB48500][00000686CAE00000 50] Android_Mid, [00000686CAB49680][00000686CAE05000 50] Android_High, [00000686CAB4AB80][00000686CAE07800 50] Android_Default, [00000686CAB4B7C0][00000686CAE0A000 50] Android_Adreno4xx, [00000686CAB49140][00000686CAE0C800 50] Android_Adreno5xx_Low, [00000686CAB43480][00000686CADF2800 50] Android_Adreno5xx, [00000686CAB43B80][00000686CAE10000 50] Android_Adreno6xx, [00000686CAB41DC0][00000686CAE15000 50] Android_Adreno6xx_Vulkan, [00000686CAB48DC0][00000686CAE17800 50] Android_Adreno7xx, [00000686CAB4A9C0][00000686CAE1A000 50] Android_Adreno7xx_Vulkan, [00000686CAB49A00][00000686CAE1C800 50] Android_Mali_T6xx, [00000686CAB46C80][00000686CAE02800 50] Android_Mali_T7xx, [00000686CAB43F00][00000686CAE20000 50] Android_Mali_T8xx, [00000686CAB49BC0][00000686CAE25000 50] Android_Mali_G71, [00000686CAB46580][00000686CAE27800 50] Android_Mali_G72, [00000686CAB408C0][00000686CAE2A000 50] Android_Mali_G72_Vulkan, [00000686CAB40A80][00000686CAE2C800 50] Android_Mali_G76, [00000686CAB4BD00][00000686CAE12800 50] Android_Mali_G76_Vulkan, [00000686CAB45940][00000686CAE30000 50] Android_Mali_G77, [00000686CAB4BB40][00000686CAE35000 50] Android_Mali_G77_Vulkan, [00000686CAB4A100][00000686CAE37800 50] Android_Mali_G78, [00000686CAB4BEC0][00000686CAE3A000 50] Android_Mali_G78_Vulkan, [00000686CAB4B600][00000686CAE3C800 50] Android_Mali_G710, [00000686CAB45240][00000686CAE22800 50] Android_Mali_G710_Vulkan, [00000686CAB4C080][00000686CAE40000 50] Android_Xclipse_920, [00000686CAB494C0][00000686CAE45000 50] Android_Xclipse_920_Vulkan, [00000686CAB4CCC0][00000686CAE47800 50] Android_Vulkan_SM5, [00000686CAB4C5C0][00000686CAE4A000 50] Android_PowerVR_G6xxx, [00000686CAB43100][00000686CAE4C800 50] Android_PowerVR_GT7xxx, [00000686CAB4C940][00000686CAE32800 50] Android_PowerVR_GE8xxx, [00000686CAB4B980][00000686CAE50000 50] Android_PowerVR_GM9xxx, [00000686CAB455C0][00000686CAE55000 50] Android_PowerVR_GM9xxx_Vulkan, [00000686CAB4D040][00000686CAE57800 50] Android_TegraK1, [00000686CAB4AD40][00000686CAE5A000 50] Android_Unknown_Vulkan, [00000686CAB4DC80][00000686CAE5C800 50] Oculus_Quest, [00000686CAB4D580][00000686CAE42800 50] Oculus_Quest2, [00000686CAB4D900][00000686CAE60000 50] HoloLens, 
+[2022.07.22-17.32.43:512][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2022.07.22-17.32.43:582][  0]LogTexture: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2022.07.22-17.32.43:808][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2022.07.22-17.32.43:808][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2022.07.22-17.32.43:808][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2022.07.22-17.32.43:808][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2022.07.22-17.32.43:808][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2022.07.22-17.32.43:832][  0]LogNetVersion: WarehouseWreckage 1.0.0, NetCL: 19505902, EngineNetVer: 23, GameNetVer: 0 (Checksum: 3870070901)
+[2022.07.22-17.32.44:000][  0]LogTurnkeySupport: Completed SDK detection: ExitCode = 0
+[2022.07.22-17.32.44:000][  0]LogSlate: Border
+[2022.07.22-17.32.44:000][  0]LogSlate: BreadcrumbButton
+[2022.07.22-17.32.44:000][  0]LogSlate: Default
+[2022.07.22-17.32.44:000][  0]LogSlate: Icons.Save
+[2022.07.22-17.32.44:000][  0]LogSlate: Icons.Toolbar.Settings
+[2022.07.22-17.32.44:000][  0]LogSlate: ListView
+[2022.07.22-17.32.44:000][  0]LogSlate: SoftwareCursor_CardinalCross
+[2022.07.22-17.32.44:000][  0]LogSlate: SoftwareCursor_Grab
+[2022.07.22-17.32.44:000][  0]LogSlate: TableView.DarkRow
+[2022.07.22-17.32.44:000][  0]LogSlate: TableView.Row
+[2022.07.22-17.32.44:000][  0]LogSlate: TreeView
+[2022.07.22-17.32.44:197][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.44:228][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.44:228][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.44:352][  0]LogUObjectArray: 20557 objects as part of root set at end of initial load.
+[2022.07.22-17.32.44:352][  0]LogUObjectAllocator: 5584240 out of 0 bytes used by permanent object pool.
+[2022.07.22-17.32.44:353][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2022.07.22-17.32.44:458][  0]LogTurnkeySupport: Turnkey Platform: Android: (Status=Invalid, Installed=, AutoSDK=, MinAllowed=r21a, MaxAllowed=r23a, Flags="Platform_InvalidHostPrerequisites", Error="Android Studio is not installed correctly.|Android SDK directory is not set correctly.")
+[2022.07.22-17.32.44:458][  0]LogTurnkeySupport: Turnkey Platform: IOS: (Status=Invalid, Installed=, AutoSDK=, MinAllowed=1100.0.0.0, MaxAllowed=1399.0, Flags="Platform_ValidHostPrerequisites")
+[2022.07.22-17.32.44:458][  0]LogTurnkeySupport: Turnkey Platform: Linux: (Status=Invalid, Installed=, AutoSDK=, MinAllowed=v10_clang-5.0.0-centos7, MaxAllowed=v19_clang-11.0.1-centos7, Flags="Platform_ValidHostPrerequisites")
+[2022.07.22-17.32.44:458][  0]LogTurnkeySupport: Turnkey Platform: LinuxArm64: (Status=Invalid, Installed=, AutoSDK=, MinAllowed=v10_clang-5.0.0-centos7, MaxAllowed=v19_clang-11.0.1-centos7, Flags="Platform_ValidHostPrerequisites")
+[2022.07.22-17.32.44:458][  0]LogTurnkeySupport: Turnkey Platform: Win64: (Status=Valid, Installed=10.0.22000.0, AutoSDK=, MinAllowed=10.0.00000.0, MaxAllowed=10.9.99999.0, Flags="InstalledSdk_ValidVersionExists")
+[2022.07.22-17.32.44:837][  0]LogPython: Using Python 3.9.7
+[2022.07.22-17.32.45:891][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: BAA4BB01416C0FA62F906E865EC39A07 | Instance: 0125BE7B4B33AEAD261F06B4481A45FF (DESKTOP-3KESGN4-21344).
+[2022.07.22-17.32.45:940][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2022.07.22-17.32.45:950][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2022.07.22-17.32.46:051][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.46:054][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.46:074][  0]SourceControl: Source control is disabled
+[2022.07.22-17.32.46:092][  0]LogUProjectInfo: Found projects:
+[2022.07.22-17.32.46:488][  0]LogOpenImageDenoise: OIDN starting up
+[2022.07.22-17.32.46:572][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2022.07.22-17.32.46:594][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.07.22-17.32.46:594][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.07.22-17.32.46:689][  0]LogCollectionManager: Loaded 0 collections in 0.001929 seconds
+[2022.07.22-17.32.46:795][  0]LogFileCache: Scanning file cache for directory 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Collections/' took 0.00s
+[2022.07.22-17.32.46:795][  0]LogFileCache: Scanning file cache for directory 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/Developers/noahs/Collections/' took 0.00s
+[2022.07.22-17.32.46:795][  0]LogFileCache: Scanning file cache for directory 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/Collections/' took 0.00s
+[2022.07.22-17.32.47:110][  0]LogEngine: Initializing Engine...
+[2022.07.22-17.32.47:123][  0]LogStylusInput: Initializing StylusInput subsystem.
+[2022.07.22-17.32.47:140][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2022.07.22-17.32.47:383][  0]LogInit: Initializing FReadOnlyCVARCache
+[2022.07.22-17.32.47:384][  0]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.32.47:393][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.32.47:421][  0]LogAIModule: Creating AISystem for world Untitled
+[2022.07.22-17.32.47:422][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2022.07.22-17.32.47:457][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2022.07.22-17.32.47:457][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2022.07.22-17.32.47:457][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: Audio Device Manager Initialized
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.32.47:458][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.32.47:458][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.32.47:467][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.32.47:541][  0]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.32.47:541][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.32.47:545][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.32.47:545][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.32.47:546][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2022.07.22-17.32.47:546][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2022.07.22-17.32.47:548][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2022.07.22-17.32.47:548][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=1
+[2022.07.22-17.32.47:548][  0]LogInit: FAudioDevice initialized.
+[2022.07.22-17.32.47:548][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2022.07.22-17.32.47:548][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2022.07.22-17.32.47:548][  0]LogInit: Texture streaming: Enabled
+[2022.07.22-17.32.47:587][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 5.0.1-19764885+++UE5+Release-5.0
+[2022.07.22-17.32.47:599][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2022.07.22-17.32.47:632][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2022.07.22-17.32.47:638][  0]LogLiveCoding: Display: Starting LiveCoding
+[2022.07.22-17.32.47:639][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: UnrealEditor Win64 Development
+[2022.07.22-17.33.16:937][  0]LogLiveCoding: Display: First instance in process group "UE_WarehouseWreckage_0x7ec507e1", spawning console
+[2022.07.22-17.33.16:937][  0]LogLiveCoding: Display: Waiting for server
+[2022.07.22-17.33.16:937][  0]LogLiveCoding: Display: Successfully initialized, removing startup thread
+[2022.07.22-17.33.17:031][  0]LogInit: Transaction tracking system initialized
+[2022.07.22-17.33.17:106][  0]BlueprintLog: New page: Editor Load
+[2022.07.22-17.33.17:312][  0]LocalizationService: Localization service is disabled
+[2022.07.22-17.33.17:366][  0]TimingProfiler: Initialize
+[2022.07.22-17.33.17:367][  0]TimingProfiler: OnSessionChanged
+[2022.07.22-17.33.17:367][  0]LoadingProfiler: Initialize
+[2022.07.22-17.33.17:367][  0]LoadingProfiler: OnSessionChanged
+[2022.07.22-17.33.17:367][  0]NetworkingProfiler: Initialize
+[2022.07.22-17.33.17:367][  0]NetworkingProfiler: OnSessionChanged
+[2022.07.22-17.33.17:367][  0]MemoryProfiler: Initialize
+[2022.07.22-17.33.17:367][  0]MemoryProfiler: OnSessionChanged
+[2022.07.22-17.33.18:511][  0]LogFileCache: Scanning file cache for directory 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/' took 0.02s
+[2022.07.22-17.33.18:511][  0]LogLevelSequenceEditor: LevelSequenceEditor subsystem initialized.
+[2022.07.22-17.33.18:637][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2022.07.22-17.33.18:645][  0]SourceControl: Source control is disabled
+[2022.07.22-17.33.18:646][  0]LogUnrealEdMisc: Loading editor; pre map load, took 53.951
+[2022.07.22-17.33.18:646][  0]Cmd: MAP LOAD FILE="../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/StarterContent/Maps/Minimal_Default.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2022.07.22-17.33.18:647][  0]LightingResults: New page: Lighting Build
+[2022.07.22-17.33.18:658][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.33.18:658][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.33.18:658][  0]MapCheck: New page: Map Check
+[2022.07.22-17.33.18:658][  0]LightingResults: New page: Lighting Build
+[2022.07.22-17.33.18:665][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.07.22-17.33.18:667][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2022.07.22-17.33.19:004][  0]LogStaticMesh: StaticMesh /Game/StarterContent/Props/SM_Chair.SM_Chair should be resaved to improve async compilation performance.
+[2022.07.22-17.33.19:012][  0]LogStaticMesh: StaticMesh /Game/StarterContent/Props/SM_Statue.SM_Statue should be resaved to improve async compilation performance.
+[2022.07.22-17.33.19:019][  0]LogStaticMesh: StaticMesh /Game/StarterContent/Props/SM_TableRound.SM_TableRound should be resaved to improve async compilation performance.
+[2022.07.22-17.33.19:050][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Minimal_Default'.
+[2022.07.22-17.33.19:050][  0]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.33.19:050][  0]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.33.19:050][  0]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.33.19:062][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2022.07.22-17.33.19:071][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.37ms
+[2022.07.22-17.33.19:071][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2022.07.22-17.33.19:071][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.472ms to complete.
+[2022.07.22-17.33.19:072][  0]LogFileHelpers: Loading map 'Minimal_Default' took 0.426
+[2022.07.22-17.33.19:088][  0]LogUnrealEdMisc: Total Editor Startup Time, took 54.394
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: ================================================
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: Total job queries 0, among them cache hits 0 (0.00%)
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: Tracking 0 distinct input hashes that result in 0 distinct outputs (0.00%)
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: RAM used: 0.00 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.00%
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: Shaders Compiled: 0
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: Jobs assigned 0, completed 0 (0.00%)
+[2022.07.22-17.33.19:088][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 0.00 s
+[2022.07.22-17.33.19:089][  0]LogShaderCompilers: Display: ================================================
+[2022.07.22-17.33.19:231][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.33.19:237][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.33.19:242][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.33.19:247][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.33.19:375][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/StarterContent.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:375][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:379][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:379][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:382][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:382][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:385][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:385][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:391][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:391][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:394][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:394][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:397][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:397][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:400][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:400][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:402][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:402][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.19:405][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.0/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2022.07.22-17.33.19:405][  0]LogPakFile: Display: Mount point: 'root:/' is not mounted to a valid Root Path yet, assets in this pak file may not be accessible until a corresponding UFS Mount Point is added through FPackageName::RegisterMountPoint.
+[2022.07.22-17.33.20:525][  0]LogSlate: Took 0.000164 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2022.07.22-17.33.20:540][  0]LogSlate: Took 0.001722 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2022.07.22-17.33.20:542][  0]LogSlate: Took 0.001250 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2022.07.22-17.33.21:081][  0]LogStall: Startup...
+[2022.07.22-17.33.21:083][  0]LogStall: Startup complete.
+[2022.07.22-17.33.21:106][  0]LogLoad: (Engine Initialization) Total time: 56.41 seconds
+[2022.07.22-17.33.21:106][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2022.07.22-17.33.21:226][  0]LogAssetRegistry: Asset discovery search completed in 40.3072 seconds
+[2022.07.22-17.33.21:235][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000002 seconds (updated 0 objects)
+[2022.07.22-17.33.21:254][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2022.07.22-17.33.21:292][  0]LogSlate: Took 0.000414 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2022.07.22-17.33.21:584][  1]LogSlate: Took 0.000162 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2022.07.22-17.34.07:516][281]LogSlate: Took 0.001077 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2022.07.22-17.34.14:113][763]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default
+[2022.07.22-17.34.14:115][763]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.34.15:397][763]LogSlate: Took 0.000168 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2022.07.22-17.34.50:811][934]LogEditorClassViewer: Warning: Class /Engine/Tutorial/InWorldBlueprintEditing/TutorialAssets/IWBE_Blutility.IWBE_Blutility_C has parent /Script/Blutility.PlacedEditorUtilityBase, but this parent is not found. The Class will not be shown in ClassViewer.
+[2022.07.22-17.35.30:821][689]LogDerivedDataCache: C:/Users/noahs/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:51.653 and deleted 2 file(s) with total size 0 MiB.
+[2022.07.22-17.37.06:453][702]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.37.06:462][702]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-17.37.06:463][702]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-17.37.06:511][702]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2022.07.22-17.37.06:512][702]LogPlayLevel: PlayLevel: Blueprint regeneration took 49 ms (1 blueprints)
+[2022.07.22-17.37.06:515][702]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:37:06 AM)
+[2022.07.22-17.37.06:518][702]LogOnline: OSS: Created online subsystem instance for: NULL
+[2022.07.22-17.37.06:518][702]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2022.07.22-17.37.06:519][702]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.37.06:523][702]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003571s)
+[2022.07.22-17.37.06:523][702]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003650s)
+[2022.07.22-17.37.06:523][702]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.37.06:523][702]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.37.06:523][702]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.37.06:524][702]LogPlayLevel: PIE: World Init took: (0.000677s)
+[2022.07.22-17.37.06:547][702]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2022.07.22-17.37.06:548][702]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.37.06:548][702]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.37.06:548][702]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.37.06:548][702]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.37.06:548][702]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.37.06:548][702]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.37.06:550][702]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.37.06:617][702]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.37.06:617][702]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.37.06:617][702]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.37.06:617][702]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.37.06:618][702]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2022.07.22-17.37.06:618][702]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2022.07.22-17.37.06:619][702]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2022.07.22-17.37.06:619][702]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2022.07.22-17.37.06:619][702]LogInit: FAudioDevice initialized.
+[2022.07.22-17.37.06:619][702]LogAudio: Display: Audio Device (ID: 2) registered with world 'Minimal_Default'.
+[2022.07.22-17.37.06:691][702]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.37.06:692][702]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.37.06:693][702]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.37.06
+[2022.07.22-17.37.06:694][702]LogWorld: Bringing up level for play took: 0.001673
+[2022.07.22-17.37.06:696][702]LogOnline: OSS: Created online subsystem instance for: :Context_5
+[2022.07.22-17.37.06:719][702]LogBlueprintUserMessages: [Minimal_Default_C_0] Welcome to Warehouse Wreckage
+[2022.07.22-17.37.06:719][702]LogBlueprintUserMessages: [Minimal_Default_C_0] Ready to poop?
+[2022.07.22-17.37.06:720][702]PIE: Server logged in
+[2022.07.22-17.37.06:721][702]PIE: Play in editor total start time 0.26 seconds.
+[2022.07.22-17.37.15:155][611]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.37.15:155][611]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.37.15:155][611]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.37.15:159][611]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.37.15:160][611]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.37.15:167][611]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.37.15:171][611]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.37.15:201][611]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2022.07.22-17.37.15:202][611]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2022.07.22-17.37.15:230][611]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2022.07.22-17.37.15:257][612]LogPlayLevel: Display: Destroying online subsystem :Context_5
+[2022.07.22-17.38.51:524][361]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.38.51:531][361]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-17.38.51:531][361]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-17.38.51:586][361]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2022.07.22-17.38.51:586][361]LogPlayLevel: PlayLevel: Blueprint regeneration took 55 ms (1 blueprints)
+[2022.07.22-17.38.51:586][361]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:38:51 AM)
+[2022.07.22-17.38.51:586][361]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.38.51:589][361]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002976s)
+[2022.07.22-17.38.51:589][361]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003042s)
+[2022.07.22-17.38.51:589][361]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.38.51:590][361]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.38.51:590][361]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.38.51:590][361]LogPlayLevel: PIE: World Init took: (0.000620s)
+[2022.07.22-17.38.51:617][361]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2022.07.22-17.38.51:618][361]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.38.51:618][361]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.38.51:618][361]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.38.51:619][361]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.38.51:619][361]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.38.51:619][361]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.38.51:620][361]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.38.51:682][361]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.38.51:682][361]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.38.51:682][361]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.38.51:682][361]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.38.51:683][361]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2022.07.22-17.38.51:683][361]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2022.07.22-17.38.51:685][361]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2022.07.22-17.38.51:685][361]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2022.07.22-17.38.51:685][361]LogInit: FAudioDevice initialized.
+[2022.07.22-17.38.51:685][361]LogAudio: Display: Audio Device (ID: 3) registered with world 'Minimal_Default'.
+[2022.07.22-17.38.51:744][361]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.38.51:744][361]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.38.51:745][361]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.38.51
+[2022.07.22-17.38.51:746][361]LogWorld: Bringing up level for play took: 0.001376
+[2022.07.22-17.38.51:747][361]LogOnline: OSS: Created online subsystem instance for: :Context_6
+[2022.07.22-17.38.51:748][361]LogBlueprintUserMessages: [Minimal_Default_C_1] Welcome to Warehouse Wreckage
+[2022.07.22-17.38.51:748][361]LogBlueprintUserMessages: [Minimal_Default_C_1] Ready to poop?
+[2022.07.22-17.38.51:749][361]PIE: Server logged in
+[2022.07.22-17.38.51:749][361]PIE: Play in editor total start time 0.218 seconds.
+[2022.07.22-17.38.55:564][773]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.38.55:564][773]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.38.55:565][773]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.38.55:569][773]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.38.55:569][773]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.38.55:579][773]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.38.55:583][773]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.38.55:611][773]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2022.07.22-17.38.55:612][773]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2022.07.22-17.38.55:620][773]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2022.07.22-17.38.55:647][774]LogPlayLevel: Display: Destroying online subsystem :Context_6
+[2022.07.22-17.39.12:695][543]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.39.12:702][543]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-17.39.12:702][543]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-17.39.12:751][543]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2022.07.22-17.39.12:752][543]LogPlayLevel: PlayLevel: Blueprint regeneration took 49 ms (1 blueprints)
+[2022.07.22-17.39.12:752][543]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:39:12 AM)
+[2022.07.22-17.39.12:752][543]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.39.12:755][543]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002997s)
+[2022.07.22-17.39.12:755][543]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003065s)
+[2022.07.22-17.39.12:755][543]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.39.12:755][543]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.39.12:755][543]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.39.12:756][543]LogPlayLevel: PIE: World Init took: (0.000642s)
+[2022.07.22-17.39.12:783][543]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2022.07.22-17.39.12:783][543]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.39.12:783][543]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.39.12:783][543]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.39.12:784][543]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.39.12:784][543]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.39.12:784][543]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.39.12:786][543]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.39.12:854][543]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.39.12:855][543]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.39.12:855][543]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.39.12:855][543]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.39.12:856][543]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2022.07.22-17.39.12:856][543]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2022.07.22-17.39.12:857][543]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2022.07.22-17.39.12:857][543]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2022.07.22-17.39.12:857][543]LogInit: FAudioDevice initialized.
+[2022.07.22-17.39.12:857][543]LogAudio: Display: Audio Device (ID: 4) registered with world 'Minimal_Default'.
+[2022.07.22-17.39.12:907][543]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.39.12:907][543]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.39.12:908][543]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.39.12
+[2022.07.22-17.39.12:908][543]LogWorld: Bringing up level for play took: 0.000839
+[2022.07.22-17.39.12:910][543]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2022.07.22-17.39.12:911][543]LogBlueprintUserMessages: [Minimal_Default_C_2] Welcome to Warehouse Wreckage
+[2022.07.22-17.39.12:911][543]LogBlueprintUserMessages: [Minimal_Default_C_2] Ready to poop?
+[2022.07.22-17.39.12:911][543]PIE: Server logged in
+[2022.07.22-17.39.12:912][543]PIE: Play in editor total start time 0.209 seconds.
+[2022.07.22-17.39.20:364][373]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.39.20:364][373]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.39.20:365][373]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.39.20:369][373]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.39.20:369][373]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.39.20:379][373]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.39.20:383][373]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.39.20:409][373]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2022.07.22-17.39.20:410][373]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2022.07.22-17.39.20:418][373]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2022.07.22-17.39.20:444][374]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2022.07.22-17.39.28:304][308]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.39.28:311][308]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-17.39.28:312][308]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-17.39.28:359][308]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2022.07.22-17.39.28:360][308]LogPlayLevel: PlayLevel: Blueprint regeneration took 48 ms (1 blueprints)
+[2022.07.22-17.39.28:360][308]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:39:28 AM)
+[2022.07.22-17.39.28:360][308]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.39.28:363][308]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003217s)
+[2022.07.22-17.39.28:363][308]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003291s)
+[2022.07.22-17.39.28:363][308]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.39.28:364][308]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.39.28:364][308]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.39.28:364][308]LogPlayLevel: PIE: World Init took: (0.000588s)
+[2022.07.22-17.39.28:391][308]LogUObjectHash: Compacting FUObjectHashTables data took   1.11ms
+[2022.07.22-17.39.28:391][308]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.39.28:392][308]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.39.28:392][308]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.39.28:392][308]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.39.28:392][308]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.39.28:392][308]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.39.28:394][308]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.39.28:454][308]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.39.28:455][308]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.39.28:455][308]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.39.28:455][308]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.39.28:456][308]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2022.07.22-17.39.28:456][308]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2022.07.22-17.39.28:457][308]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2022.07.22-17.39.28:457][308]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2022.07.22-17.39.28:457][308]LogInit: FAudioDevice initialized.
+[2022.07.22-17.39.28:457][308]LogAudio: Display: Audio Device (ID: 5) registered with world 'Minimal_Default'.
+[2022.07.22-17.39.28:506][308]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.39.28:506][308]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.39.28:507][308]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.39.28
+[2022.07.22-17.39.28:507][308]LogWorld: Bringing up level for play took: 0.000921
+[2022.07.22-17.39.28:509][308]LogOnline: OSS: Created online subsystem instance for: :Context_8
+[2022.07.22-17.39.28:510][308]LogBlueprintUserMessages: [Minimal_Default_C_3] Welcome to Warehouse Wreckage
+[2022.07.22-17.39.28:510][308]LogBlueprintUserMessages: [Minimal_Default_C_3] Ready to poop?
+[2022.07.22-17.39.28:511][308]PIE: Server logged in
+[2022.07.22-17.39.28:511][308]PIE: Play in editor total start time 0.199 seconds.
+[2022.07.22-17.39.32:343][731]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.39.32:344][731]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.39.32:344][731]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.39.32:348][731]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.39.32:348][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.39.32:358][731]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.39.32:363][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.39.32:390][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2022.07.22-17.39.32:391][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2022.07.22-17.39.32:399][731]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2022.07.22-17.39.32:425][732]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2022.07.22-17.43.45:841][974]LogUObjectHash: Compacting FUObjectHashTables data took   1.61ms
+[2022.07.22-17.43.45:853][974]LogPackageLocalizationCache: Processed 30 localized package path(s) for 1 prioritized culture(s) in 0.007603 seconds
+[2022.07.22-17.43.45:876][974]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto1
+[2022.07.22-17.43.45:878][974]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default_Auto112C90D9840E944ABB1BBB88DEA85681D.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto1.umap'
+[2022.07.22-17.43.45:886][974]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/StarterContent/Maps/Minimal_Default' took 0.074
+[2022.07.22-17.43.45:886][974]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.074
+[2022.07.22-17.59.18:235][904]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.59.18:242][904]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.07.22-17.59.18:242][904]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:59:18 AM)
+[2022.07.22-17.59.18:243][904]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.59.18:246][904]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003510s)
+[2022.07.22-17.59.18:246][904]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003586s)
+[2022.07.22-17.59.18:246][904]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.59.18:246][904]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.59.18:247][904]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.59.18:247][904]LogPlayLevel: PIE: World Init took: (0.000699s)
+[2022.07.22-17.59.18:277][904]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2022.07.22-17.59.18:277][904]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.59.18:277][904]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.59.18:277][904]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.59.18:278][904]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.59.18:278][904]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.59.18:278][904]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.59.18:280][904]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.59.18:345][904]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.59.18:346][904]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.59.18:346][904]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.59.18:346][904]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.59.18:346][904]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2022.07.22-17.59.18:346][904]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2022.07.22-17.59.18:347][904]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2022.07.22-17.59.18:347][904]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2022.07.22-17.59.18:347][904]LogInit: FAudioDevice initialized.
+[2022.07.22-17.59.18:347][904]LogAudio: Display: Audio Device (ID: 6) registered with world 'Minimal_Default'.
+[2022.07.22-17.59.18:399][904]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.59.18:400][904]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.59.18:401][904]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.59.18
+[2022.07.22-17.59.18:401][904]LogWorld: Bringing up level for play took: 0.001368
+[2022.07.22-17.59.18:403][904]LogOnline: OSS: Created online subsystem instance for: :Context_9
+[2022.07.22-17.59.18:404][904]LogBlueprintUserMessages: [Minimal_Default_C_3] Welcome to Warehouse Wreckage
+[2022.07.22-17.59.18:404][904]LogBlueprintUserMessages: [Minimal_Default_C_3] Ready to poop?
+[2022.07.22-17.59.18:405][904]PIE: Server logged in
+[2022.07.22-17.59.18:405][904]PIE: Play in editor total start time 0.163 seconds.
+[2022.07.22-17.59.25:241][654]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.59.25:241][654]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.59.25:242][654]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.59.25:246][654]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.59.25:246][654]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.59.25:254][654]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.59.25:259][654]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.59.25:291][654]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2022.07.22-17.59.25:293][654]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2022.07.22-17.59.25:300][654]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2022.07.22-17.59.25:327][655]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2022.07.22-17.59.38:236][907]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-17.59.38:242][907]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.07.22-17.59.38:242][907]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 3:59:38 AM)
+[2022.07.22-17.59.38:242][907]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.59.38:245][907]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002930s)
+[2022.07.22-17.59.38:245][907]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.002994s)
+[2022.07.22-17.59.38:245][907]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-17.59.38:245][907]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-17.59.38:246][907]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-17.59.38:246][907]LogPlayLevel: PIE: World Init took: (0.000597s)
+[2022.07.22-17.59.38:273][907]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2022.07.22-17.59.38:274][907]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-17.59.38:274][907]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-17.59.38:274][907]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-17.59.38:274][907]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-17.59.38:274][907]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-17.59.38:274][907]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-17.59.38:276][907]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-17.59.38:335][907]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-17.59.38:335][907]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-17.59.38:335][907]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-17.59.38:335][907]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-17.59.38:336][907]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2022.07.22-17.59.38:336][907]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2022.07.22-17.59.38:337][907]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2022.07.22-17.59.38:337][907]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2022.07.22-17.59.38:337][907]LogInit: FAudioDevice initialized.
+[2022.07.22-17.59.38:337][907]LogAudio: Display: Audio Device (ID: 7) registered with world 'Minimal_Default'.
+[2022.07.22-17.59.38:400][907]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.59.38:400][907]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-17.59.38:401][907]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-10.59.38
+[2022.07.22-17.59.38:401][907]LogWorld: Bringing up level for play took: 0.001284
+[2022.07.22-17.59.38:403][907]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2022.07.22-17.59.38:404][907]LogBlueprintUserMessages: [Minimal_Default_C_3] Welcome to Warehouse Wreckage
+[2022.07.22-17.59.38:404][907]LogBlueprintUserMessages: [Minimal_Default_C_3] Ready to poop?
+[2022.07.22-17.59.38:405][907]PIE: Server logged in
+[2022.07.22-17.59.38:405][907]PIE: Play in editor total start time 0.163 seconds.
+[2022.07.22-17.59.57:322][ 83]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-17.59.57:322][ 83]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-17.59.57:323][ 83]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-17.59.57:328][ 83]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-17.59.57:328][ 83]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.59.57:337][ 83]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-17.59.57:341][ 83]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-17.59.57:367][ 83]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2022.07.22-17.59.57:368][ 83]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2022.07.22-17.59.57:375][ 83]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2022.07.22-17.59.57:400][ 84]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2022.07.22-18.00.01:003][489]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-18.00.01:009][489]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.07.22-18.00.01:009][489]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 4:00:01 AM)
+[2022.07.22-18.00.01:010][489]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.00.01:013][489]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003042s)
+[2022.07.22-18.00.01:013][489]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003109s)
+[2022.07.22-18.00.01:013][489]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-18.00.01:013][489]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.00.01:013][489]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-18.00.01:013][489]LogPlayLevel: PIE: World Init took: (0.000606s)
+[2022.07.22-18.00.01:041][489]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2022.07.22-18.00.01:041][489]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-18.00.01:041][489]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-18.00.01:042][489]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-18.00.01:042][489]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-18.00.01:042][489]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-18.00.01:042][489]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-18.00.01:044][489]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-18.00.01:104][489]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-18.00.01:104][489]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-18.00.01:104][489]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-18.00.01:104][489]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-18.00.01:104][489]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2022.07.22-18.00.01:104][489]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2022.07.22-18.00.01:105][489]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2022.07.22-18.00.01:105][489]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2022.07.22-18.00.01:105][489]LogInit: FAudioDevice initialized.
+[2022.07.22-18.00.01:105][489]LogAudio: Display: Audio Device (ID: 8) registered with world 'Minimal_Default'.
+[2022.07.22-18.00.01:116][489]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-18.00.01:116][489]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-11.00.01
+[2022.07.22-18.00.01:117][489]LogWorld: Bringing up level for play took: 0.000772
+[2022.07.22-18.00.01:118][489]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2022.07.22-18.00.01:119][489]LogBlueprintUserMessages: [Minimal_Default_C_3] Welcome to Warehouse Wreckage
+[2022.07.22-18.00.01:119][489]LogBlueprintUserMessages: [Minimal_Default_C_3] Ready to poop?
+[2022.07.22-18.00.01:119][489]PIE: Server logged in
+[2022.07.22-18.00.01:120][489]PIE: Play in editor total start time 0.111 seconds.
+[2022.07.22-18.02.35:242][808]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.02.35:242][808]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.02.35:242][808]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-18.02.35:243][808]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.02.35:253][808]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-18.02.35:257][808]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.02.35:284][808]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.02.35:284][808]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2022.07.22-18.02.35:286][808]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2022.07.22-18.02.35:296][808]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2022.07.22-18.02.35:310][809]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2022.07.22-18.03.20:058][753]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2022.07.22-18.03.20:083][753]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto2
+[2022.07.22-18.03.20:086][753]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default_Auto24A7443D64C379DAF197510B2E7F35095.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto2.umap'
+[2022.07.22-18.03.20:094][753]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/StarterContent/Maps/Minimal_Default' took 0.064
+[2022.07.22-18.03.20:094][753]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.064
+[2022.07.22-18.05.47:405][942]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-18.05.47:412][942]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-18.05.47:413][942]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-18.05.47:461][942]LogUObjectHash: Compacting FUObjectHashTables data took   1.57ms
+[2022.07.22-18.05.47:462][942]LogPlayLevel: PlayLevel: Blueprint regeneration took 50 ms (1 blueprints)
+[2022.07.22-18.05.47:463][942]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 4:05:47 AM)
+[2022.07.22-18.05.47:463][942]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.05.47:466][942]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003196s)
+[2022.07.22-18.05.47:466][942]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003263s)
+[2022.07.22-18.05.47:466][942]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-18.05.47:466][942]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.05.47:466][942]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-18.05.47:467][942]LogPlayLevel: PIE: World Init took: (0.000711s)
+[2022.07.22-18.05.47:496][942]LogUObjectHash: Compacting FUObjectHashTables data took   1.11ms
+[2022.07.22-18.05.47:496][942]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-18.05.47:496][942]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-18.05.47:496][942]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-18.05.47:497][942]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-18.05.47:497][942]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-18.05.47:497][942]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-18.05.47:498][942]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-18.05.47:559][942]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-18.05.47:559][942]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-18.05.47:559][942]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-18.05.47:559][942]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-18.05.47:561][942]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=9
+[2022.07.22-18.05.47:561][942]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2022.07.22-18.05.47:562][942]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2022.07.22-18.05.47:562][942]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=9
+[2022.07.22-18.05.47:562][942]LogInit: FAudioDevice initialized.
+[2022.07.22-18.05.47:562][942]LogAudio: Display: Audio Device (ID: 9) registered with world 'Minimal_Default'.
+[2022.07.22-18.05.47:617][942]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.05.47:617][942]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-18.05.47:618][942]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-11.05.47
+[2022.07.22-18.05.47:618][942]LogWorld: Bringing up level for play took: 0.000912
+[2022.07.22-18.05.47:620][942]LogOnline: OSS: Created online subsystem instance for: :Context_12
+[2022.07.22-18.05.47:621][942]LogBlueprintUserMessages: [Minimal_Default_C_4] Welcome to Warehouse Wreckage
+[2022.07.22-18.05.47:621][942]LogBlueprintUserMessages: [Minimal_Default_C_4] Ready to poop?
+[2022.07.22-18.05.47:622][942]PIE: Server logged in
+[2022.07.22-18.05.47:622][942]PIE: Play in editor total start time 0.21 seconds.
+[2022.07.22-18.05.53:301][548]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.05.53:301][548]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.05.53:301][548]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-18.05.53:305][548]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-18.05.53:306][548]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.05.53:312][548]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-18.05.53:316][548]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.05.53:345][548]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2022.07.22-18.05.53:346][548]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2022.07.22-18.05.53:353][548]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2022.07.22-18.05.53:367][549]LogPlayLevel: Display: Destroying online subsystem :Context_12
+[2022.07.22-18.06.21:495][292]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-18.06.21:503][292]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-18.06.21:503][292]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-18.06.21:551][292]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2022.07.22-18.06.21:552][292]LogPlayLevel: PlayLevel: Blueprint regeneration took 49 ms (1 blueprints)
+[2022.07.22-18.06.21:552][292]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 4:06:21 AM)
+[2022.07.22-18.06.21:552][292]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.06.21:555][292]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003030s)
+[2022.07.22-18.06.21:555][292]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003095s)
+[2022.07.22-18.06.21:555][292]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-18.06.21:555][292]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.06.21:555][292]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-18.06.21:556][292]LogPlayLevel: PIE: World Init took: (0.000613s)
+[2022.07.22-18.06.21:584][292]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2022.07.22-18.06.21:585][292]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-18.06.21:585][292]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-18.06.21:585][292]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-18.06.21:585][292]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-18.06.21:585][292]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-18.06.21:585][292]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-18.06.21:587][292]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-18.06.21:646][292]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-18.06.21:646][292]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-18.06.21:646][292]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-18.06.21:646][292]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-18.06.21:647][292]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2022.07.22-18.06.21:647][292]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2022.07.22-18.06.21:648][292]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2022.07.22-18.06.21:648][292]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2022.07.22-18.06.21:648][292]LogInit: FAudioDevice initialized.
+[2022.07.22-18.06.21:648][292]LogAudio: Display: Audio Device (ID: 10) registered with world 'Minimal_Default'.
+[2022.07.22-18.06.21:682][292]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.06.21:682][292]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-18.06.21:683][292]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-11.06.21
+[2022.07.22-18.06.21:683][292]LogWorld: Bringing up level for play took: 0.000856
+[2022.07.22-18.06.21:685][292]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2022.07.22-18.06.21:686][292]LogBlueprintUserMessages: [Minimal_Default_C_5] Welcome to Warehouse Wreckage
+[2022.07.22-18.06.21:686][292]LogBlueprintUserMessages: [Minimal_Default_C_5] Ready to poop?
+[2022.07.22-18.06.21:687][292]PIE: Server logged in
+[2022.07.22-18.06.21:687][292]PIE: Play in editor total start time 0.185 seconds.
+[2022.07.22-18.06.33:931][681]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.06.33:931][681]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.06.33:932][681]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-18.06.33:937][681]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-18.06.33:937][681]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.06.33:945][681]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-18.06.33:950][681]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.06.33:976][681]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.07.22-18.06.33:977][681]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2022.07.22-18.06.33:978][681]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2022.07.22-18.06.33:986][681]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2022.07.22-18.06.34:016][684]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2022.07.22-18.06.41:317][115]LogSlate: Took 0.007493 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2022.07.22-18.06.41:324][115]LogSlate: Took 0.000164 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2022.07.22-18.06.42:366][223]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BP_Projectile.BP_Projectile
+[2022.07.22-18.06.42:366][223]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.06.48:514][585]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-18.06.48:514][585]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.06.48:547][585]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BP_Projectile.BP_Projectile
+[2022.07.22-18.06.48:547][585]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.07.21:238][513]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-18.07.21:246][513]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.07.22-18.07.21:246][513]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 4:07:21 AM)
+[2022.07.22-18.07.21:246][513]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.07.21:249][513]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002974s)
+[2022.07.22-18.07.21:249][513]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003038s)
+[2022.07.22-18.07.21:249][513]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-18.07.21:249][513]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-18.07.21:249][513]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-18.07.21:249][513]LogPlayLevel: PIE: World Init took: (0.000648s)
+[2022.07.22-18.07.21:288][513]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2022.07.22-18.07.21:289][513]LogAudio: Display: Creating Audio Device:                 Id: 11, Scope: Unique, Realtime: True
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-18.07.21:289][513]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-18.07.21:289][513]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-18.07.21:290][513]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-18.07.21:290][513]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-18.07.21:290][513]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-18.07.21:291][513]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-18.07.21:351][513]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-18.07.21:351][513]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-18.07.21:351][513]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-18.07.21:352][513]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-18.07.21:353][513]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=11
+[2022.07.22-18.07.21:353][513]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=11
+[2022.07.22-18.07.21:354][513]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=11
+[2022.07.22-18.07.21:354][513]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=11
+[2022.07.22-18.07.21:354][513]LogInit: FAudioDevice initialized.
+[2022.07.22-18.07.21:354][513]LogAudio: Display: Audio Device (ID: 11) registered with world 'Minimal_Default'.
+[2022.07.22-18.07.21:415][513]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.07.21:415][513]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-18.07.21:416][513]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-11.07.21
+[2022.07.22-18.07.21:416][513]LogWorld: Bringing up level for play took: 0.001000
+[2022.07.22-18.07.21:419][513]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2022.07.22-18.07.21:420][513]LogBlueprintUserMessages: [Minimal_Default_C_5] Welcome to Warehouse Wreckage
+[2022.07.22-18.07.21:420][513]LogBlueprintUserMessages: [Minimal_Default_C_5] Ready to poop?
+[2022.07.22-18.07.21:421][513]PIE: Server logged in
+[2022.07.22-18.07.21:422][513]PIE: Play in editor total start time 0.177 seconds.
+[2022.07.22-18.07.30:021][157]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-18.07.30:021][157]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-18.07.30:022][157]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-18.07.30:027][157]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-18.07.30:027][157]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.07.30:041][157]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-18.07.30:045][157]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-18.07.30:077][157]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.07.22-18.07.30:077][157]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11
+[2022.07.22-18.07.30:078][157]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11
+[2022.07.22-18.07.30:086][157]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2022.07.22-18.07.30:320][158]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2022.07.22-18.13.47:592][157]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2022.07.22-18.13.47:619][157]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto3
+[2022.07.22-18.13.47:619][157]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default_Auto3FCF3F8E747B9047D3FE6E78FBD05CE0B.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto3.umap'
+[2022.07.22-18.13.47:637][157]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/StarterContent/Maps/Minimal_Default' took 0.085
+[2022.07.22-18.13.47:637][157]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.085
+[2022.07.22-18.13.47:638][157]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP_Projectile] ([2] browsable assets)...
+[2022.07.22-18.13.47:717][157]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/BP_Projectile.BP_Projectile]
+[2022.07.22-18.13.47:762][157]OBJ SavePackage:     Rendered thumbnail for [BlueprintGeneratedClass /Game/BP_Projectile.BP_Projectile_C]
+[2022.07.22-18.13.47:762][157]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP_Projectile]
+[2022.07.22-18.13.47:775][157]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/BP_Projectile_Auto3
+[2022.07.22-18.13.47:776][157]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/BP_Projectile_Auto3D921193D46263C40A83E0C85A3485098.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/BP_Projectile_Auto3.uasset'
+[2022.07.22-18.13.47:781][157]LogFileHelpers: Auto-saving content packages took 0.143
+[2022.07.22-18.35.21:243][ 30]LogDerivedDataCache: C:/Users/noahs/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:41.974 and deleted 0 file(s) with total size 0 MiB.
+[2022.07.22-18.54.57:143][965]BlueprintLog: New page: Compile Minimal_Default
+[2022.07.22-18.54.57:208][965]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2022.07.22-18.54.59:355][209]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2022.07.22-18.54.59:452][209]LogUObjectHash: Compacting FUObjectHashTables data took   0.51ms
+[2022.07.22-18.54.59:475][209]LogSavePackage: Moving output files for package: /Game/StarterContent/Maps/Minimal_Default
+[2022.07.22-18.54.59:477][209]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default6948D561463F583A4C3859A683B64E9C.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/StarterContent/Maps/Minimal_Default.umap'
+[2022.07.22-18.54.59:497][209]LogFileHelpers: No new changes to save!
+[2022.07.22-18.54.59:497][209]LogFileHelpers: Saving map 'Minimal_Default' took 0.080
+[2022.07.22-18.54.59:497][209]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP_Projectile" FILE="../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/BP_Projectile.uasset" SILENT=true
+[2022.07.22-18.54.59:502][209]LogSavePackage: Moving output files for package: /Game/BP_Projectile
+[2022.07.22-18.54.59:504][209]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/BP_ProjectileAE6F32A945A7888810EE788B5589AFC7.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/BP_Projectile.uasset'
+[2022.07.22-18.54.59:530][209]AssetCheck: New page: Asset Save: multiple assets
+[2022.07.22-18.54.59:530][209]LogContentValidation: Display: Validating Blueprint /Game/BP_Projectile.BP_Projectile
+[2022.07.22-18.54.59:530][209]LogContentValidation: Display: Validating World /Game/StarterContent/Maps/Minimal_Default.Minimal_Default
+[2022.07.22-19.20.49:460][ 48]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2022.07.22-19.20.49:486][ 48]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto4
+[2022.07.22-19.20.49:486][ 48]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default_Auto4D62B80F94F7DD10C985CD4BF8732B890.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto4.umap'
+[2022.07.22-19.20.49:502][ 48]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/StarterContent/Maps/Minimal_Default' took 0.081
+[2022.07.22-19.20.49:502][ 48]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.081
+[2022.07.22-19.22.43:066][422]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-19.22.43:102][422]BlueprintLog: New page: Pre-Play auto-recompile
+[2022.07.22-19.22.43:104][422]LogPlayLevel: [PlayLevel] Compiling Minimal_Default before play...
+[2022.07.22-19.22.43:165][422]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2022.07.22-19.22.43:166][422]LogPlayLevel: PlayLevel: Blueprint regeneration took 63 ms (1 blueprints)
+[2022.07.22-19.22.43:179][422]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 5:22:43 AM)
+[2022.07.22-19.22.43:198][422]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-19.22.43:320][422]LogPlayLevel: PIE: StaticDuplicateObject took: (0.121840s)
+[2022.07.22-19.22.43:320][422]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.123280s)
+[2022.07.22-19.22.43:322][422]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-19.22.43:343][422]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-19.22.43:380][422]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-19.22.43:404][422]LogPlayLevel: PIE: World Init took: (0.082535s)
+[2022.07.22-19.22.43:440][422]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2022.07.22-19.22.43:449][422]LogAudio: Display: Creating Audio Device:                 Id: 12, Scope: Unique, Realtime: True
+[2022.07.22-19.22.43:453][422]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-19.22.43:453][422]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-19.22.43:454][422]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-19.22.43:454][422]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-19.22.43:454][422]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-19.22.43:454][422]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-19.22.43:454][422]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-19.22.43:455][422]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-19.22.43:460][422]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-19.22.43:460][422]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-19.22.43:460][422]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-19.22.43:468][422]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-19.22.43:537][422]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-19.22.43:543][422]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-19.22.43:543][422]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-19.22.43:544][422]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-19.22.43:549][422]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=12
+[2022.07.22-19.22.43:549][422]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=12
+[2022.07.22-19.22.43:552][422]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=12
+[2022.07.22-19.22.43:552][422]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=12
+[2022.07.22-19.22.43:552][422]LogInit: FAudioDevice initialized.
+[2022.07.22-19.22.43:552][422]LogAudio: Display: Audio Device (ID: 12) registered with world 'Minimal_Default'.
+[2022.07.22-19.22.43:622][422]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-19.22.43:628][422]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-19.22.43:661][422]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-12.22.43
+[2022.07.22-19.22.43:666][422]LogWorld: Bringing up level for play took: 0.036896
+[2022.07.22-19.22.43:683][422]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2022.07.22-19.22.43:730][422]LogBlueprintUserMessages: [Minimal_Default_C_7] Welcome to Warehouse Wreckage
+[2022.07.22-19.22.43:730][422]LogBlueprintUserMessages: [Minimal_Default_C_7] Ready to poop?
+[2022.07.22-19.22.43:735][422]PIE: Server logged in
+[2022.07.22-19.22.43:736][422]PIE: Play in editor total start time 0.65 seconds.
+[2022.07.22-19.22.51:552][263]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-19.22.51:552][263]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-19.22.51:564][263]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-19.22.51:572][263]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-19.22.51:582][263]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.22.51:611][263]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-19.22.51:618][263]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.22.51:669][263]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12
+[2022.07.22-19.22.51:671][263]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12
+[2022.07.22-19.22.51:715][263]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2022.07.22-19.22.51:728][264]LogPlayLevel: Display: Destroying online subsystem :Context_18
+[2022.07.22-19.23.14:492][489]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2022.07.22-19.23.14:496][489]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.07.22-19.23.14:497][489]PIE: New page: PIE session: Minimal_Default (Jul 22, 2022, 5:23:14 AM)
+[2022.07.22-19.23.14:497][489]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-19.23.14:500][489]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003405s)
+[2022.07.22-19.23.14:500][489]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.003483s)
+[2022.07.22-19.23.14:500][489]LogSubsystemCollection: Failed to initialize subsystem dependency (WorldPartitionSubsystem)
+[2022.07.22-19.23.14:500][489]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2022.07.22-19.23.14:501][489]LogAIModule: Creating AISystem for world Minimal_Default
+[2022.07.22-19.23.14:503][489]LogPlayLevel: PIE: World Init took: (0.003202s)
+[2022.07.22-19.23.14:539][489]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2022.07.22-19.23.14:540][489]LogAudio: Display: Creating Audio Device:                 Id: 13, Scope: Unique, Realtime: True
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.07.22-19.23.14:540][489]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.07.22-19.23.14:540][489]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.07.22-19.23.14:540][489]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.07.22-19.23.14:540][489]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.07.22-19.23.14:540][489]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.07.22-19.23.14:542][489]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2022.07.22-19.23.14:600][489]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2022.07.22-19.23.14:601][489]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.07.22-19.23.14:601][489]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.07.22-19.23.14:601][489]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.07.22-19.23.14:602][489]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=13
+[2022.07.22-19.23.14:602][489]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=13
+[2022.07.22-19.23.14:603][489]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=13
+[2022.07.22-19.23.14:603][489]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=13
+[2022.07.22-19.23.14:603][489]LogInit: FAudioDevice initialized.
+[2022.07.22-19.23.14:603][489]LogAudio: Display: Audio Device (ID: 13) registered with world 'Minimal_Default'.
+[2022.07.22-19.23.14:668][489]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-19.23.14:668][489]LogLoad: Game class is 'GameModeBase'
+[2022.07.22-19.23.14:669][489]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2022.07.22-12.23.14
+[2022.07.22-19.23.14:669][489]LogWorld: Bringing up level for play took: 0.000878
+[2022.07.22-19.23.14:671][489]LogOnline: OSS: Created online subsystem instance for: :Context_19
+[2022.07.22-19.23.14:672][489]LogBlueprintUserMessages: [Minimal_Default_C_7] Welcome to Warehouse Wreckage
+[2022.07.22-19.23.14:672][489]LogBlueprintUserMessages: [Minimal_Default_C_7] Ready to poop?
+[2022.07.22-19.23.14:673][489]PIE: Server logged in
+[2022.07.22-19.23.14:674][489]PIE: Play in editor total start time 0.178 seconds.
+[2022.07.22-19.23.18:513][888]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.07.22-19.23.18:513][888]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2022.07.22-19.23.18:513][888]LogSlate: Window 'WarehouseWreckage Preview [NetMode: Standalone]  (64-bit/SM5)' being destroyed
+[2022.07.22-19.23.18:519][888]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-19.23.18:519][888]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.23.18:528][888]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.07.22-19.23.18:533][888]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.23.18:566][888]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13
+[2022.07.22-19.23.18:569][888]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13
+[2022.07.22-19.23.18:576][888]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2022.07.22-19.23.18:587][889]LogPlayLevel: Display: Destroying online subsystem :Context_19
+[2022.07.22-19.28.36:891][ 69]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/Collections/' because it could not be accessed. Aborting watch request...
+[2022.07.22-19.28.36:891][ 69]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/Developers/noahs/Collections/' because it could not be accessed. Aborting watch request...
+[2022.07.22-19.28.36:891][ 69]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Collections/' because it could not be accessed. Aborting watch request...
+[2022.07.22-19.31.02:603][503]LogUObjectHash: Compacting FUObjectHashTables data took   2.07ms
+[2022.07.22-19.31.02:627][503]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto5
+[2022.07.22-19.31.02:627][503]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_Default_Auto530C3AFF3472740C7D59508A263A82B56.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto5.umap'
+[2022.07.22-19.31.02:637][503]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/StarterContent/Maps/Minimal_Default' took 0.072
+[2022.07.22-19.31.02:637][503]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.072
+[2022.07.22-19.32.44:937][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/BaseTextures/BG_D.BG_D (TFO_AutoDXT, 8X8 X1X1) (Required Memory Estimate: 0.001221 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.44:937][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/BaseTextures/T_MASK1.T_MASK1 (TFO_AutoDXT, 256X256 X1X1) (Required Memory Estimate: 1.250 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.44:937][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/BaseTextures/BB_D.BB_D (TFO_AutoDXT, 8X8 X1X1) (Required Memory Estimate: 0.001221 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.44:937][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/BaseTextures/B_N.B_N (TFO_BC5, 8X8 X1X1) (Required Memory Estimate: 0.001221 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.44:937][848]LogMaterial: Display: Missing cached shadermap for M_base in PCD3D_SM5, Default, SM5 (DDC key hash: 8D91F01D1866C24B3B020D78DE96A20F12470B30), compiling. 
+[2022.07.22-19.32.45:534][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Barrel01_N.T_Barrel01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:534][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Barrel01_D.T_Barrel01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:534][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Barrel01_SRM.T_Barrel01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:534][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/BaseTextures/T_MASK2.T_MASK2 (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:534][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Box01_D.T_Box01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:535][848]LogMaterial: Display: Missing cached shadermap for MI_Barrel01_2 in PCD3D_SM5, Default, SM5 (DDC key hash: E67FA9E1799E6699B176F771AE3D21BAE80FA2AB), compiling. 
+[2022.07.22-19.32.45:921][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Box01_N.T_Box01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.45:921][848]LogMaterial: Display: Missing cached shadermap for MI_Barrel01_4 in PCD3D_SM5, Default, SM5 (DDC key hash: 651DBDE4CB1FC77AED0EB04E8121F158666C08A6), compiling. 
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Box01_SRM.T_Box01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Cartonbox01_D.T_Cartonbox01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Hose_D.T_Hose_D (TFO_AutoDXT, 256X256 X1X1) (Required Memory Estimate: 1.250 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Cartonbox01_N.T_Cartonbox01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Cartonbox01_SRM.T_Cartonbox01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Hose_N.T_Hose_N (TFO_BC5, 256X256 X1X1) (Required Memory Estimate: 1.250 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Hose_SRM.T_Hose_SRM (TFO_AutoDXT, 256X256 X1X1) (Required Memory Estimate: 1.250 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:278][848]LogMaterial: Display: Missing cached shadermap for MI_Barrel01_5 in PCD3D_SM5, Default, SM5 (DDC key hash: 856E771E9973779F757E7B9138BD0D6C5990A409), compiling. 
+[2022.07.22-19.32.46:689][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Newspaper01_D.T_Newspaper01_D (TFO_AutoDXT, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.46:689][848]LogMaterial: Display: Missing cached shadermap for MI_Barrel01_6 in PCD3D_SM5, Default, SM5 (DDC key hash: D9CE4F7322724F984B103EC022320F78126B1BED), compiling. 
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Newspaper01_N.T_Newspaper01_N (TFO_BC5, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Newspaper01_SRM.T_Newspaper01_SRM (TFO_AutoDXT, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Rack_N.T_Rack_N (TFO_BC5, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Rack_D.T_Rack_D (TFO_AutoDXT, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Rack_SRM.T_Rack_SRM (TFO_AutoDXT, 1024X1024 X1X1) (Required Memory Estimate: 20.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Tarp01_SRM.T_Tarp01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:113][848]LogMaterial: Display: Missing cached shadermap for MI_Box01_1 in PCD3D_SM5, Default, SM5 (DDC key hash: 003CBDD8DAE7D0C6B8B425255739494EFE3A59FF), compiling. 
+[2022.07.22-19.32.47:529][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_TrafficBarrel01_N.T_TrafficBarrel01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:529][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Tarp02_D.T_Tarp02_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:529][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Tarp01_N.T_Tarp01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:529][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_TrafficBarrel01_D.T_TrafficBarrel01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:529][848]LogMaterial: Display: Missing cached shadermap for MI_Box01_4 in PCD3D_SM5, Default, SM5 (DDC key hash: 7DD1B0E73925A253F45AC6B01EFEBB08DE89EA42), compiling. 
+[2022.07.22-19.32.47:935][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_TrafficBarrel01_SRM.T_TrafficBarrel01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:935][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_Tarp01_D.T_Tarp01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:935][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_WaterTank01_D.T_WaterTank01_D (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.47:935][848]LogMaterial: Display: Missing cached shadermap for MI_Cartonbox01_1 in PCD3D_SM5, Default, SM5 (DDC key hash: FD8CCEB7C23B40475326347AA41C6C8BFFEF29D8), compiling. 
+[2022.07.22-19.32.48:329][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_WaterTank01_N.T_WaterTank01_N (TFO_BC5, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.48:329][848]LogTexture: Display: Building textures: /Game/IndustryPropsPack6/Textures/T_WaterTank01_SRM.T_WaterTank01_SRM (TFO_AutoDXT, 2048X2048 X1X1) (Required Memory Estimate: 80.000 MB), EncodeSpeed: Fast
+[2022.07.22-19.32.48:329][848]LogMaterial: Display: Missing cached shadermap for MI_Cartonbox01_2 in PCD3D_SM5, Default, SM5 (DDC key hash: 0DEEBE05B5BE643D56E4669228872B9113F71D4F), compiling. 
+[2022.07.22-19.32.48:701][848]LogMaterial: Display: Missing cached shadermap for MI_Gray in PCD3D_SM5, Default, SM5 (DDC key hash: EF6E327B1E8EBD113DA3FD0309843DE31076D777), compiling. 
+[2022.07.22-19.32.49:055][848]LogMaterial: Display: Missing cached shadermap for MI_Hose01_2 in PCD3D_SM5, Default, SM5 (DDC key hash: 44D1F3F4F2A0B257BF509219FA7C1C83DE1DEA58), compiling. 
+[2022.07.22-19.32.49:389][848]LogMaterial: Display: Missing cached shadermap for MI_Newspaper01_1 in PCD3D_SM5, Default, SM5 (DDC key hash: 3346E0F499B2393F0A2B0B39E987EF0139C9B123), compiling. 
+[2022.07.22-19.32.49:785][848]LogMaterial: Display: Missing cached shadermap for MI_Rack01_1 in PCD3D_SM5, Default, SM5 (DDC key hash: 64677BC5183CA4C11DAB0A3B296DFA7B52BE0F2E), compiling. 
+[2022.07.22-19.32.50:166][848]LogMaterial: Display: Missing cached shadermap for MI_Tarp01_2 in PCD3D_SM5, Default, SM5 (DDC key hash: B4B3BC4C88ACDBADE7DF9DAC6493302B032D234A), compiling. 
+[2022.07.22-19.32.50:537][848]LogMaterial: Display: Missing cached shadermap for MI_TrafficBarrel01_1 in PCD3D_SM5, Default, SM5 (DDC key hash: 55097996DA981378C6C39D8781A7551770A4D256), compiling. 
+[2022.07.22-19.32.50:887][848]LogMaterial: Display: Missing cached shadermap for MI_WaterTank01 in PCD3D_SM5, Default, SM5 (DDC key hash: 21D130CF271218352F3E1393591C83D14A88FC06), compiling. 
+[2022.07.22-19.32.51:304][848]LogStaticMesh: Display: Building static mesh SM_Barrel02...
+[2022.07.22-19.32.51:304][848]LogStaticMesh: Display: Building static mesh SM_Barrel03...
+[2022.07.22-19.32.51:304][848]LogStaticMesh: Display: Building static mesh SM_Barrel01...
+[2022.07.22-19.32.51:304][848]LogStaticMesh: Display: Building static mesh SM_Box01...
+[2022.07.22-19.32.51:304][848]LogStaticMesh: Display: Building static mesh SM_Barrel04...
+[2022.07.22-19.32.51:417][848]LogStaticMesh: Built static mesh [0.48s] /Game/IndustryPropsPack6/Meshes/SM_Barrel03.SM_Barrel03
+[2022.07.22-19.32.51:418][848]LogStaticMesh: Display: Building static mesh SM_Barrel03...
+[2022.07.22-19.32.51:418][848]LogStaticMesh: Built static mesh [0.49s] /Game/IndustryPropsPack6/Meshes/SM_Barrel02.SM_Barrel02
+[2022.07.22-19.32.51:418][848]LogStaticMesh: Display: Building static mesh SM_Barrel02...
+[2022.07.22-19.32.51:561][853]LogStaticMesh: Built static mesh [0.65s] /Game/IndustryPropsPack6/Meshes/SM_Barrel01.SM_Barrel01
+[2022.07.22-19.32.51:577][854]LogStaticMesh: Display: Building static mesh SM_Barrel01...
+[2022.07.22-19.32.51:885][869]LogStaticMesh: Built static mesh [0.49s] /Game/IndustryPropsPack6/Meshes/SM_Barrel03.SM_Barrel03
+[2022.07.22-19.32.51:903][870]LogStaticMesh: Built static mesh [0.50s] /Game/IndustryPropsPack6/Meshes/SM_Barrel02.SM_Barrel02
+[2022.07.22-19.32.51:919][870]LogStaticMesh: Display: Building static mesh SM_Hose01...
+[2022.07.22-19.32.51:929][871]LogStaticMesh: Display: Building static mesh SM_TrafficBarrel01...
+[2022.07.22-19.32.51:960][873]LogStaticMesh: Built static mesh [1.02s] /Game/IndustryPropsPack6/Meshes/SM_Box01.SM_Box01
+[2022.07.22-19.32.51:974][874]LogStaticMesh: Display: Building static mesh SM_Box01...
+[2022.07.22-19.32.52:283][893]LogStaticMesh: Built static mesh [0.70s] /Game/IndustryPropsPack6/Meshes/SM_Barrel01.SM_Barrel01
+[2022.07.22-19.32.52:292][894]LogStaticMesh: Display: Building static mesh SM_Newspaper02...
+[2022.07.22-19.32.52:292][894]LogStaticMesh: Built static mesh [0.37s] /Game/IndustryPropsPack6/Meshes/SM_TrafficBarrel01.SM_TrafficBarrel01
+[2022.07.22-19.32.52:298][894]LogStaticMesh: Display: Building static mesh SM_TrafficBarrel01...
+[2022.07.22-19.32.52:365][899]LogStaticMesh: Built static mesh [0.44s] /Game/IndustryPropsPack6/Meshes/SM_Hose01.SM_Hose01
+[2022.07.22-19.32.52:369][899]LogStaticMesh: Display: Building static mesh SM_Hose01...
+[2022.07.22-19.32.52:384][900]LogStaticMesh: Built static mesh [0.09s] /Game/IndustryPropsPack6/Meshes/SM_Newspaper02.SM_Newspaper02
+[2022.07.22-19.32.52:417][902]LogStaticMesh: Display: Building static mesh SM_Tarp01...
+[2022.07.22-19.32.52:669][917]LogStaticMesh: Built static mesh [0.36s] /Game/IndustryPropsPack6/Meshes/SM_TrafficBarrel01.SM_TrafficBarrel01
+[2022.07.22-19.32.52:689][918]LogStaticMesh: Display: Building static mesh SM_Tarp02...
+[2022.07.22-19.32.52:822][926]LogStaticMesh: Built static mesh [0.45s] /Game/IndustryPropsPack6/Meshes/SM_Hose01.SM_Hose01
+[2022.07.22-19.32.52:828][926]LogStaticMesh: Display: Building static mesh SM_Newspaper03...
+[2022.07.22-19.32.52:938][933]LogStaticMesh: Built static mesh [0.11s] /Game/IndustryPropsPack6/Meshes/SM_Newspaper03.SM_Newspaper03
+[2022.07.22-19.32.52:946][933]LogStaticMesh: Display: Building static mesh SM_Newspaper01...
+[2022.07.22-19.32.52:972][934]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_Newspaper01.SM_Newspaper01
+[2022.07.22-19.32.53:018][937]LogStaticMesh: Built static mesh [1.04s] /Game/IndustryPropsPack6/Meshes/SM_Box01.SM_Box01
+[2022.07.22-19.32.53:032][938]LogStaticMesh: Built static mesh [0.61s] /Game/IndustryPropsPack6/Meshes/SM_Tarp01.SM_Tarp01
+[2022.07.22-19.32.53:032][938]LogStaticMesh: Display: Building static mesh SM_Tarp01...
+[2022.07.22-19.32.53:063][940]LogStaticMesh: Display: Building static mesh SM_Box02...
+[2022.07.22-19.32.53:093][942]LogStaticMesh: Built static mesh [0.40s] /Game/IndustryPropsPack6/Meshes/SM_Tarp02.SM_Tarp02
+[2022.07.22-19.32.53:093][942]LogStaticMesh: Display: Building static mesh SM_Box03...
+[2022.07.22-19.32.53:095][942]LogStaticMesh: Display: Building static mesh SM_Tarp02...
+[2022.07.22-19.32.53:444][962]LogStaticMesh: Built static mesh [0.35s] /Game/IndustryPropsPack6/Meshes/SM_Tarp02.SM_Tarp02
+[2022.07.22-19.32.53:457][963]LogStaticMesh: Display: Building static mesh SM_CartonGarbage05...
+[2022.07.22-19.32.53:490][965]LogStaticMesh: Built static mesh [0.04s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage05.SM_CartonGarbage05
+[2022.07.22-19.32.53:499][966]LogStaticMesh: Display: Building static mesh SM_CartonGarbage05...
+[2022.07.22-19.32.53:535][968]LogStaticMesh: Built static mesh [0.04s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage05.SM_CartonGarbage05
+[2022.07.22-19.32.53:550][969]LogStaticMesh: Built static mesh [0.52s] /Game/IndustryPropsPack6/Meshes/SM_Tarp01.SM_Tarp01
+[2022.07.22-19.32.53:569][970]LogStaticMesh: Display: Building static mesh SM_Rack02...
+[2022.07.22-19.32.53:577][971]LogStaticMesh: Display: Building static mesh SM_CartonGarbage09...
+[2022.07.22-19.32.53:634][975]LogStaticMesh: Built static mesh [0.07s] /Game/IndustryPropsPack6/Meshes/SM_Rack02.SM_Rack02
+[2022.07.22-19.32.53:638][975]LogStaticMesh: Display: Building static mesh SM_Rack02...
+[2022.07.22-19.32.53:690][978]LogStaticMesh: Built static mesh [0.05s] /Game/IndustryPropsPack6/Meshes/SM_Rack02.SM_Rack02
+[2022.07.22-19.32.53:712][980]LogStaticMesh: Display: Building static mesh SM_Rack01...
+[2022.07.22-19.32.53:865][989]LogStaticMesh: Built static mesh [0.29s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage09.SM_CartonGarbage09
+[2022.07.22-19.32.53:870][989]LogStaticMesh: Display: Building static mesh SM_CartonGarbage09...
+[2022.07.22-19.32.53:891][990]LogStaticMesh: Built static mesh [0.18s] /Game/IndustryPropsPack6/Meshes/SM_Rack01.SM_Rack01
+[2022.07.22-19.32.53:961][990]LogStaticMesh: Display: Building static mesh SM_Rack01...
+[2022.07.22-19.32.53:961][990]LogStaticMesh: Built static mesh [0.89s] /Game/IndustryPropsPack6/Meshes/SM_Box02.SM_Box02
+[2022.07.22-19.32.53:961][990]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2022.07.22-19.32.53:977][990]LogStaticMesh: Display: Building static mesh SM_Box02...
+[2022.07.22-19.32.54:069][990]LogStaticMesh: Built static mesh [0.15s] /Game/IndustryPropsPack6/Meshes/SM_Rack01.SM_Rack01
+[2022.07.22-19.32.54:069][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage03...
+[2022.07.22-19.32.54:088][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage03.SM_CartonGarbage03
+[2022.07.22-19.32.54:095][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage03...
+[2022.07.22-19.32.54:124][990]LogStaticMesh: Built static mesh [0.02s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage03.SM_CartonGarbage03
+[2022.07.22-19.32.54:124][990]LogStaticMesh: Display: Building static mesh SM_CartonBox01...
+[2022.07.22-19.32.54:130][990]LogStaticMesh: Built static mesh [0.01s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox01.SM_CartonBox01
+[2022.07.22-19.32.54:141][990]LogStaticMesh: Display: Building static mesh SM_CartonBox01...
+[2022.07.22-19.32.54:142][990]LogStaticMesh: Built static mesh [0.01s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox01.SM_CartonBox01
+[2022.07.22-19.32.54:160][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage04...
+[2022.07.22-19.32.54:167][990]LogStaticMesh: Built static mesh [0.30s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage09.SM_CartonGarbage09
+[2022.07.22-19.32.54:178][990]LogStaticMesh: Display: Building static mesh SM_CartonBox02...
+[2022.07.22-19.32.54:178][990]LogStaticMesh: Built static mesh [0.02s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage04.SM_CartonGarbage04
+[2022.07.22-19.32.54:186][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage04...
+[2022.07.22-19.32.54:196][990]LogStaticMesh: Built static mesh [0.02s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox02.SM_CartonBox02
+[2022.07.22-19.32.54:204][990]LogStaticMesh: Display: Building static mesh SM_CartonBox02...
+[2022.07.22-19.32.54:205][990]LogStaticMesh: Built static mesh [0.02s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage04.SM_CartonGarbage04
+[2022.07.22-19.32.54:215][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage06...
+[2022.07.22-19.32.54:222][990]LogStaticMesh: Built static mesh [0.02s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox02.SM_CartonBox02
+[2022.07.22-19.32.54:232][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage01...
+[2022.07.22-19.32.54:258][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage01.SM_CartonGarbage01
+[2022.07.22-19.32.54:268][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage01...
+[2022.07.22-19.32.54:268][990]LogStaticMesh: Built static mesh [0.05s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage06.SM_CartonGarbage06
+[2022.07.22-19.32.54:269][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage06...
+[2022.07.22-19.32.54:294][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage01.SM_CartonGarbage01
+[2022.07.22-19.32.54:305][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage07...
+[2022.07.22-19.32.54:312][990]LogStaticMesh: Built static mesh [0.04s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage06.SM_CartonGarbage06
+[2022.07.22-19.32.54:367][990]LogStaticMesh: Display: Building static mesh SM_WaterTank01...
+[2022.07.22-19.32.54:431][990]LogStaticMesh: Built static mesh [0.13s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage07.SM_CartonGarbage07
+[2022.07.22-19.32.54:438][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage07...
+[2022.07.22-19.32.54:580][990]LogStaticMesh: Built static mesh [0.14s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage07.SM_CartonGarbage07
+[2022.07.22-19.32.54:590][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage08...
+[2022.07.22-19.32.54:679][990]LogStaticMesh: Built static mesh [0.08s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage08.SM_CartonGarbage08
+[2022.07.22-19.32.54:679][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage08...
+[2022.07.22-19.32.54:768][990]LogStaticMesh: Built static mesh [0.09s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage08.SM_CartonGarbage08
+[2022.07.22-19.32.54:774][990]LogStaticMesh: Built static mesh [3.75s] /Game/IndustryPropsPack6/Meshes/SM_Barrel04.SM_Barrel04
+[2022.07.22-19.32.54:787][990]LogStaticMesh: Display: Building static mesh SM_Pallet01...
+[2022.07.22-19.32.54:805][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage02...
+[2022.07.22-19.32.54:840][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage02.SM_CartonGarbage02
+[2022.07.22-19.32.54:840][990]LogStaticMesh: Display: Building static mesh SM_CartonGarbage02...
+[2022.07.22-19.32.54:840][990]LogStaticMesh: Built static mesh [0.88s] /Game/IndustryPropsPack6/Meshes/SM_Box02.SM_Box02
+[2022.07.22-19.32.54:858][990]LogStaticMesh: Display: Building static mesh SM_CartonBox03...
+[2022.07.22-19.32.54:876][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonGarbage02.SM_CartonGarbage02
+[2022.07.22-19.32.54:876][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox03.SM_CartonBox03
+[2022.07.22-19.32.54:876][990]LogStaticMesh: Display: Building static mesh SM_CartonBox03...
+[2022.07.22-19.32.54:910][990]LogStaticMesh: Built static mesh [0.03s] /Game/IndustryPropsPack6/Meshes/SM_CartonBox03.SM_CartonBox03
+[2022.07.22-19.32.55:071][990]LogStaticMesh: Built static mesh [0.29s] /Game/IndustryPropsPack6/Meshes/SM_Pallet01.SM_Pallet01
+[2022.07.22-19.32.55:077][990]LogStaticMesh: Display: Building static mesh SM_Pallet01...
+[2022.07.22-19.32.55:107][990]LogStaticMesh: Built static mesh [2.01s] /Game/IndustryPropsPack6/Meshes/SM_Box03.SM_Box03
+[2022.07.22-19.32.55:362][990]LogStaticMesh: Built static mesh [0.28s] /Game/IndustryPropsPack6/Meshes/SM_Pallet01.SM_Pallet01
+[2022.07.22-19.32.55:642][990]LogStaticMesh: Built static mesh [1.28s] /Game/IndustryPropsPack6/Meshes/SM_WaterTank01.SM_WaterTank01
+[2022.07.22-19.32.55:659][990]LogStaticMesh: Display: Building static mesh SM_WaterTank01...
+[2022.07.22-19.32.55:797][990]LogSlate: Window 'Save Content' being destroyed
+[2022.07.22-19.32.55:924][990]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2022.07.22-19.32.55:989][990]LogSavePackage: Moving output files for package: /Game/StarterContent/Maps/Minimal_Default
+[2022.07.22-19.32.55:990][990]LogSavePackage: Moving '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Saved/Minimal_DefaultAD5553BF4092A933CE1C3E9622C79DAF.tmp' to '../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/StarterContent/Maps/Minimal_Default.umap'
+[2022.07.22-19.32.56:004][990]LogFileHelpers: No new changes to save!
+[2022.07.22-19.32.56:004][990]LogFileHelpers: Saving map 'Minimal_Default' took 0.140
+[2022.07.22-19.32.56:013][990]LogAssetEditorSubsystem: Opening Asset editor for World /Game/IndustryPropsPack6/Maps/Showcase.Showcase
+[2022.07.22-19.32.56:017][990]Cmd: MAP LOAD FILE="../../../../../../Users/noahs/Documents/Unreal Projects/WarehouseWreckage/Content/IndustryPropsPack6/Maps/Showcase.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2022.07.22-19.32.56:018][990]LightingResults: New page: Lighting Build
+[2022.07.22-19.32.56:020][990]LoadErrors: New page: Loading map: Showcase.umap
+[2022.07.22-19.32.56:066][990]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-19.32.56:066][990]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.32.56:300][990]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2022.07.22-19.32.56:301][990]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.07.22-19.32.56:302][990]MapCheck: New page: Map Check
+[2022.07.22-19.32.56:302][990]LightingResults: New page: Lighting Build
+[2022.07.22-19.32.56:348][990]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.07.22-19.32.56:432][990]LogUObjectHash: Compacting FUObjectHashTables data took   3.65ms
